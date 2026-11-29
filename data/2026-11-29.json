@@ -1,0 +1,601 @@
+{
+  "date": "2026-11-29",
+  "timestamp": 1795932246571,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Gaza, Ukraine, Yemen, and Darfur conflicts see continued violence.",
+      "summary": "Violence persists in Gaza with two Doctors Without Borders workers killed in an Israeli strike, drawing UN condemnation. The hunger crisis in Yemen has worsened as humanitarian funding drops to 20%, amid ongoing conflict and restrictions. In Ukraine, Russian drone attacks killed at least 10 civilians, and Kyiv has restricted media reporting on infrastructure damage. Tribal attacks in East Darfur, Sudan, resulted in dozens killed and villages burned.",
+      "regions": [
+        {
+          "name": "Gaza Strip, Palestine",
+          "lat": 31.3547,
+          "lng": 34.3088,
+          "severity": "red",
+          "detail": "An Israeli strike killed two Doctors Without Borders workers in one of their clinics."
+        },
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Millions face worsening hunger due to reduced humanitarian funding and aid restrictions."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "A woman was killed and at least four wounded in Russian drone attacks, with Ukraine restricting media on infrastructure damage."
+        },
+        {
+          "name": "Nizhyn, Ukraine",
+          "lat": 51.0505,
+          "lng": 31.8906,
+          "severity": "red",
+          "detail": "Seven people were killed and seven wounded in a Russian attack on an enterprise."
+        },
+        {
+          "name": "East Darfur, Sudan",
+          "lat": 10.8256,
+          "lng": 26.3814,
+          "severity": "red",
+          "detail": "Dozens were killed and four villages burned in ethnically motivated tribal attacks."
+        },
+        {
+          "name": "Kandahar, Afghanistan",
+          "lat": 31.6134,
+          "lng": 65.707,
+          "severity": "yellow",
+          "detail": "Reports indicate spreading anti-Taliban resistance with nine armed incidents in nine provinces."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": "Iran was reported to have used Starlink in attacks on US forces amid ongoing regional conflict."
+        },
+        {
+          "name": "Washington D.C., USA",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "US forces are reportedly affected by Iran's use of Starlink in attacks, raising geopolitical tensions."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Data breaches, AI safety concerns, and UN rapporteur denial of entry.",
+      "summary": "The College Board experienced a cyberattack exposing user data, reportedly using sophisticated AI tools. Apple removed the MiniMax AI chatbot from its App Store due to child safety violations, highlighting ongoing AI content moderation issues. UN Special Rapporteur Francesca Albanese was denied entry to Costa Rica on national security grounds before arriving in Mexico, sparking international concern.",
+      "regions": [
+        {
+          "name": "Washington D.C., USA",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "College Board, a major US educational organization, suffered a cyberattack exposing user data."
+        },
+        {
+          "name": "San José, Costa Rica",
+          "lat": 9.9281,
+          "lng": -84.0907,
+          "severity": "red",
+          "detail": "UN Special Rapporteur Francesca Albanese was denied entry on national security grounds."
+        },
+        {
+          "name": "Mexico City, Mexico",
+          "lat": 19.4326,
+          "lng": -99.1332,
+          "severity": "green",
+          "detail": "Francesca Albanese arrived after being denied entry to Costa Rica, drawing support."
+        },
+        {
+          "name": "Cupertino, USA",
+          "lat": 37.323,
+          "lng": -122.0322,
+          "severity": "yellow",
+          "detail": "Apple removed MiniMax AI chatbot from its App Store over child safety violations."
+        },
+        {
+          "name": "Kathmandu, Nepal",
+          "lat": 27.7172,
+          "lng": 85.324,
+          "severity": "yellow",
+          "detail": "An article discusses the dystopian future implications of AI and environmental neglect, relevant to digital rights."
+        },
+        {
+          "name": "London, UK",
+          "lat": 51.5074,
+          "lng": 0.1278,
+          "severity": "yellow",
+          "detail": "The 1Password data breach, affecting customer information and source code, is noted."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "yellow",
+          "detail": "UN Women highlighted increasing pressure and online violence against women human rights defenders globally."
+        },
+        {
+          "name": "New York, USA",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "UN Secretary-General called for a global AI risk management framework within a year."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "New study on extreme precipitation; COP31 disappointments; El Niño flooding.",
+      "summary": "A Nature study published on November 29, 2026, revealed that concurrent atmospheric phenomena amplify extreme precipitation hotspots, impacting Northern Hemisphere regions. Fiji's Deputy Prime Minister expressed disappointment over COP31 outcomes in Antalya, Türkiye, stating Pacific nations did not achieve desired results for stronger climate action. Heavy rainfall and flooding linked to a powerful El Niño continue to impact northern Peru and coastal Ecuador, causing evacuations and infrastructure damage.",
+      "regions": [
+        {
+          "name": "Northern Hemisphere (General)",
+          "lat": 60,
+          "lng": 0,
+          "severity": "yellow",
+          "detail": "A new Nature study identifies concurrent atmospheric phenomena as major drivers of extreme precipitation increases."
+        },
+        {
+          "name": "Suva, Fiji",
+          "lat": -18.1248,
+          "lng": 178.4357,
+          "severity": "yellow",
+          "detail": "Fiji's Deputy PM expressed disappointment with COP31 outcomes regarding climate action."
+        },
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "yellow",
+          "detail": "COP31 concluded earlier in November with disagreements over fossil fuels and climate finance."
+        },
+        {
+          "name": "Piura, Peru",
+          "lat": -5.195,
+          "lng": -80.6328,
+          "severity": "red",
+          "detail": "Record rainfall caused waist-high floods, necessitating hundreds of rescues."
+        },
+        {
+          "name": "Esmeraldas, Ecuador",
+          "lat": 0.9575,
+          "lng": -79.6583,
+          "severity": "red",
+          "detail": "Rivers burst their banks, leading to family evacuations and widespread road closures due to El Niño."
+        },
+        {
+          "name": "Cox's Bazar, Bangladesh",
+          "lat": 21.4271,
+          "lng": 91.9632,
+          "severity": "yellow",
+          "detail": "A report warns Bangladesh's LNG plan could cost $25.8 billion annually and worsen air pollution and climate disasters."
+        },
+        {
+          "name": "Kathmandu, Nepal",
+          "lat": 27.7172,
+          "lng": 85.324,
+          "severity": "yellow",
+          "detail": "Discussions highlight humanity facing two dystopian existential crises: AI and climate change."
+        },
+        {
+          "name": "Port Moresby, Papua New Guinea",
+          "lat": -9.4438,
+          "lng": 147.1803,
+          "severity": "green",
+          "detail": "El-Nino relief funds are being delivered to communities."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Yemen's health crisis deepens; AI health info safety framework proposed.",
+      "summary": "The severe hunger crisis in Yemen, exacerbated by funding cuts and aid restrictions, continues to inflict immense public health suffering on millions. Researchers have proposed a three-layer framework to evaluate the safety and actionability of AI-generated health information, highlighting emerging concerns in digital health. The ongoing Israeli-Palestinian conflict also directly impacts public health infrastructure and access to care in Gaza.",
+      "regions": [
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Millions in Houthi-controlled areas face starvation due to severe aid shortages."
+        },
+        {
+          "name": "Gaza Strip, Palestine",
+          "lat": 31.3547,
+          "lng": 34.3088,
+          "severity": "red",
+          "detail": "Attacks on health facilities and aid workers are condemned, exacerbating a dire health situation."
+        },
+        {
+          "name": "Washington D.C., USA",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "Researchers proposed a framework for AI health information safety, emphasizing content integrity and usability."
+        },
+        {
+          "name": "Kathmandu, Nepal",
+          "lat": 27.7172,
+          "lng": 85.324,
+          "severity": "yellow",
+          "detail": "Air quality in Kathmandu is noted as 'unhealthy for sensitive groups' to 'hazardous'."
+        },
+        {
+          "name": "Dhaka, Bangladesh",
+          "lat": 23.8103,
+          "lng": 90.4125,
+          "severity": "yellow",
+          "detail": "A report indicates planned fossil fuel infrastructure risks worsening air pollution and public health."
+        },
+        {
+          "name": "Quito, Ecuador",
+          "lat": -0.1807,
+          "lng": -78.4678,
+          "severity": "yellow",
+          "detail": "Flooding from El Niño poses risks to public health and sanitation."
+        },
+        {
+          "name": "Manila, Philippines",
+          "lat": 14.5995,
+          "lng": 120.9842,
+          "severity": "yellow",
+          "detail": "Former President Duterte's ICC trial highlights past human rights abuses with public health implications during his 'war on drugs'."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The WHO condemned attacks on healthcare facilities and aid workers in Gaza, advocating for protection."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "India manufacturing leads; US jobs steady; Europe inflation dips.",
+      "summary": "India's private-sector activity held steady, with manufacturing at a high. The US job market showed solid growth, allowing the Federal Reserve to focus on inflation, while Europe saw inflation dip in France and Spain but faced sluggish growth in France. Taiwan benefited significantly from the AI boom, with a forecast of 13.28% economic growth for 2026. Geopolitical conflicts, such as the 2026 Middle East war, are identified as threats to global energy security, potentially trimming growth and fueling inflation.",
+      "regions": [
+        {
+          "name": "Mumbai, India",
+          "lat": 19.076,
+          "lng": 72.8777,
+          "severity": "green",
+          "detail": "Private-sector activity held steady with manufacturing showing strong growth."
+        },
+        {
+          "name": "Washington D.C., USA",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "Solid job growth allows the Federal Reserve to focus on managing inflation."
+        },
+        {
+          "name": "Frankfurt, Germany",
+          "lat": 50.1109,
+          "lng": 8.6821,
+          "severity": "green",
+          "detail": "Germany's economy shows strength driven by robust exports and advancements in AI."
+        },
+        {
+          "name": "Paris, France",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "severity": "yellow",
+          "detail": "Inflation dipped, but the country faces sluggish economic growth and budget fears."
+        },
+        {
+          "name": "Madrid, Spain",
+          "lat": 40.4168,
+          "lng": -3.7038,
+          "severity": "green",
+          "detail": "Inflation has dipped, offering some relief to policymakers."
+        },
+        {
+          "name": "Taipei, Taiwan",
+          "lat": 25.033,
+          "lng": 121.5654,
+          "severity": "green",
+          "detail": "The economy is expected to grow 13.28% in 2026, benefiting from the AI boom."
+        },
+        {
+          "name": "Mexico City, Mexico",
+          "lat": 19.4326,
+          "lng": -99.1332,
+          "severity": "green",
+          "detail": "Mexico's economy grew at its fastest annual pace since 2023 in Q3, buoyed by strong exports."
+        },
+        {
+          "name": "Brasília, Brazil",
+          "lat": -15.7801,
+          "lng": -47.9292,
+          "severity": "yellow",
+          "detail": "Brazil's Q3 GDP is expected to show a contraction, reflecting weakening activity under high borrowing costs."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Spain holds general elections; Ecuador local polls face legal challenges.",
+      "summary": "Spain is holding general elections for the 16th Cortes Generales on November 29, 2026, following the dissolution of parliament amid housing protests and a parliamentary defeat of housing relief plans. In Ecuador, local elections were rescheduled to November 29, 2026, but are facing political contention and pending constitutional lawsuits due to narrowed timelines for parties.",
+      "regions": [
+        {
+          "name": "Madrid, Spain",
+          "lat": 40.4168,
+          "lng": -3.7038,
+          "severity": "yellow",
+          "detail": "General elections are being held to elect members of the 16th Cortes Generales."
+        },
+        {
+          "name": "Quito, Ecuador",
+          "lat": -0.1807,
+          "lng": -78.4678,
+          "severity": "yellow",
+          "detail": "Local elections, rescheduled to November 29, face political contention and pending lawsuits."
+        },
+        {
+          "name": "Davao City, Philippines",
+          "lat": 7.1907,
+          "lng": 125.4553,
+          "severity": "yellow",
+          "detail": "Former President Rodrigo Duterte's ICC trial is seen as a 'watershed moment' for accountability and democracy."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "yellow",
+          "detail": "Ukraine restricts media reporting on infrastructure damage, impacting transparency during wartime."
+        },
+        {
+          "name": "New York, USA",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "green",
+          "detail": "The TPNW Review Conference proceeds without Japan, highlighting different approaches to global security and governance."
+        },
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "Authoritarian leaders like China's Xi Jinping are noted for seeking to weaken international institutions like the ICC."
+        },
+        {
+          "name": "Washington D.C., USA",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Discussions mention the tariff policy of the second Trump administration and its impact on the international situation."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "yellow",
+          "detail": "Russia's invasion of Ukraine and its actions are discussed in the context of geopolitical threats and influence."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Yemen's humanitarian crisis worsens critically; aid workers killed in Gaza.",
+      "summary": "Yemen's hunger crisis has worsened significantly, with humanitarian funding dropping to only 20% and aid organizations facing severe restrictions, leaving millions in dire need. In Gaza, two Doctors Without Borders workers were killed in an Israeli strike, drawing outrage from the UN and highlighting the extreme dangers faced by aid personnel. The International Day of Solidarity with the Palestinian People emphasizes the ongoing humanitarian crisis in Gaza and the occupied West Bank, urging unimpeded aid delivery and reconstruction efforts.",
+      "regions": [
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Millions in Houthi-controlled areas lack essential aid as funding drops to 20%."
+        },
+        {
+          "name": "Gaza Strip, Palestine",
+          "lat": 31.3547,
+          "lng": 34.3088,
+          "severity": "red",
+          "detail": "Two Doctors Without Borders workers were killed in an Israeli strike, underscoring the extreme dangers for aid workers."
+        },
+        {
+          "name": "Taiz, Yemen",
+          "lat": 13.5683,
+          "lng": 44.0267,
+          "severity": "red",
+          "detail": "The city suffers from a worsening food crisis due to a Houthi siege."
+        },
+        {
+          "name": "East Darfur, Sudan",
+          "lat": 10.8256,
+          "lng": 26.3814,
+          "severity": "red",
+          "detail": "Tribal attacks led to dozens killed and hundreds fleeing, creating an urgent humanitarian need."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "yellow",
+          "detail": "The UN humanitarian chief condemned attacks on aid workers and called for adherence to international humanitarian law."
+        },
+        {
+          "name": "Suva, Fiji",
+          "lat": -18.1248,
+          "lng": 178.4357,
+          "severity": "green",
+          "detail": "El-Nino relief funds are being delivered to communities in Papua New Guinea."
+        },
+        {
+          "name": "New York, USA",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "The International Day of Solidarity with the Palestinian People was observed, calling for increased humanitarian efforts."
+        },
+        {
+          "name": "West Bank, Palestine",
+          "lat": 31.9522,
+          "lng": 35.2332,
+          "severity": "red",
+          "detail": "Palestinians continue to experience settlement-related violence and displacement, impacting humanitarian conditions."
+        }
+      ],
+      "sources": [
+        {
+          "title": "aa.com.tr",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmn7sEqOjCLlIe2WO6i4Y6IC8sqOR8oWiw7Ld6VIo6AlDKe1V3gDDT3RA8b_hsr5JYxDGu0nKpaTW9QxOAYBsme69nHrH7QTMXvVkpDZqKnOYAORgOVBo2D7AvMiIdKN0utNRHYLK4vEBeSTNvO-GPYZvx8GPTGZG9n_rZ8O3HbARLMbvXPKfZZb4CpVrB2U4WA0Y4FvIYqUIsdK54W6-dtwqoFEZ7z9G81ybZ2-gwE04_cumvEaw="
+        },
+        {
+          "title": "democrata.es",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBP7OVmi_PdZ76wSMaGhJmoOjACwED00ikfWcichQG0OXiLwSn5LgXgf4tBMVtv31IPD33RpQ8wxfLjtoC1weeXMdarR7zFQR8pnQ_cU1psJypohpcsEHnxOSqaV_tLtsjcjcaRuqq5CcvfYmzg1EI1KXkuVvOkHPhydQY8z0mMJEjKJ9AjTArAcqlhTieOkgTgRVJV8WjiJTnICsvfTmgehKe58OSWI7xlXZ7QavlWhDkZKK-FKlUhlJ5NYwrii9EVwmeh9T4fMZCOBda_GDdkUWAEJcAEybS"
+        },
+        {
+          "title": "petra.gov.jo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg66vdWo56YE_21T77U4EVrHj7qZqU_a8aN6yKjMni19dO5Eb_ZmDcOOlrwU3OgAH5smxI_dHe3gDh4SOCX3s09e0NIlF-9pypQKcFy0k45KJCp3aOuz-uEr5x6WKHuHUVGTHeAydMzb04gLKsXcChEyGo2YzNI_wEw2vo6MUULzl4A2YRguyDJFKPjGCmHwp3e6UWmHJdIxpySeA="
+        },
+        {
+          "title": "tvcnews.tv",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7rNK0xn240B3kreiZO8FlBskrYob7hzacWhyabq7bfWo0cEutzBVS0wxCCG0LFxCMqcUyVoqdg4lA7ZxdSZpDqAohkTTXQcXvTg9otvdBCmj1W-cE9DgVE4CpFfZynEHjljuj8jaW5sA_T-K6dPc-idgDY_NPXhik1kavxbBEwJNTUnFx7uiOZVhBUurveGZUZw=="
+        },
+        {
+          "title": "theguardian.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXT7-otx_PccB-4QMaVR8sVtMFotQXqcaaOvwhdNFk8tJT3ypxhhGQPbXCmpD7XeEH7lpmuhh_-qkfM0UZQmgSagv9MKh2y5H6cpNzWDdmgVkTnh9J9f6K9T2wS5vYigQiBpgFC3deTswNvT0f15-9VeUHRHdz0bdbBcHE2awlURzo2hoHgK01aMx_qsF4YN1hZgCM__7gStESv2YPFGmdWencS_MR1YL7PazKGdasUJsbUCMmUZ_t1Ns-95U1S5TmqPQH1TNmvCBu05u4PtabUQ=="
+        }
+      ]
+    }
+  }
+}
