@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "timestamp": 1796191427843,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Ongoing intense conflict in Ukraine and heightened tensions involving Iran",
+      "summary": "Active hostilities continue in Eastern Europe with heavy daily casualties and infrastructure strikes, while geopolitical fallout from the ongoing conflict in Iran strains global security architectures. Diplomatic friction remains severe as international leaders trade warnings over ballistic missile threats and regional stability.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Shrapnel from a recent Russian attack struck areas near diplomatic residences, underscoring ongoing urban vulnerabilities."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Military leadership continued directing high-intensity operations and reporting heavy daily engagements along the front lines."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Security officials issued stern warnings amid ongoing regional tensions and economic pressures linked to the conflict."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The administration coordinated policy meetings regarding international security guarantees and containment of nuclear proliferation risks."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Digital infrastructure breaches and rising concerns over targeted cultural attacks",
+      "summary": "Digital security vulnerabilities came to the forefront following massive cyberattacks utilizing AI-enabled tools against government data portals. Meanwhile, international condemnation followed sectarian and property attacks on places of worship in the West Bank.",
+      "regions": [
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "yellow",
+          "detail": "Officials confirmed that tens of thousands of global affairs files were compromised in sophisticated AI-enabled cyber intrusions."
+        },
+        {
+          "name": "Taybeh, West Bank",
+          "lat": 31.95,
+          "lng": 35.3167,
+          "severity": "red",
+          "detail": "The UN strongly condemned an arson attack carried out by settlers against a local church in the village."
+        },
+        {
+          "name": "The Hague, Netherlands",
+          "lat": 52.0705,
+          "lng": 4.3007,
+          "severity": "yellow",
+          "detail": "The International Criminal Court's Assembly of States Parties convened to emphasize institutional defense against rising global impunity."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "UN report warns human development progress is severely derailed by climate risks",
+      "summary": "The United Nations Development Programme released its landmark report highlighting historic lows in global development growth, driven heavily by climate volatility and environmental hazards. Concurrently, environmental analysts noted that while fossil fuel emissions dipped slightly due to geopolitical energy shocks, structural reforms to global climate governance remain stalled.",
+      "regions": [
+        {
+          "name": "Bonn, Germany",
+          "lat": 50.7374,
+          "lng": 7.0982,
+          "severity": "yellow",
+          "detail": "The UNDP prepared for the official global launch of its 2026 Human Development Report highlighting planetary risk indexes."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Ahead of upcoming water summits, exhibitions highlighting Lake Baikal underscored global freshwater and climate vulnerability."
+        },
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "red",
+          "detail": " fallout from the deadlocked COP31 summit continued to drive intense debate over the failure to reach consensus on fossil fuels."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Guyana achieves major public health milestone with WHO disease elimination",
+      "summary": "Global public health notes a major victory as Guyana is officially validated by the WHO for eliminating mother-to-child transmission of HIV and syphilis. Nations continue focusing domestic agendas on preventative healthcare frameworks and cardiovascular disease initiatives.",
+      "regions": [
+        {
+          "name": "Georgetown, Guyana",
+          "lat": 6.8013,
+          "lng": -58.1551,
+          "severity": "green",
+          "detail": "The country was formally recognized by the World Health Organization for successfully eliminating mother-to-child transmission of HIV and syphilis."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "WHO leadership highlighted equitable healthcare achievements and spearheaded global preventative health campaigns."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "green",
+          "detail": "Government officials convened to review and implement federal infrastructure projects targeting cardiovascular disease reduction."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Supply chain fragilities persist alongside sports labor disputes and market pressures",
+      "summary": "Global economic stability is being tested by lingering energy supply vulnerabilities and geopolitical trade disruptions. In North America, structural labor tension surfaced as Major League Baseball announced an impending owner-imposed lockout following a breakdown in collective bargaining negotiations.",
+      "regions": [
+        {
+          "name": "Scottsdale, United States",
+          "lat": 33.4942,
+          "lng": -111.9261,
+          "severity": "yellow",
+          "detail": "Talks between baseball management and players concluded without a new collective bargaining agreement, triggering a lockout."
+        },
+        {
+          "name": "Tokyo, Japan",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "severity": "green",
+          "detail": "Technology firms introduced advanced cross-domain digital twin frameworks aimed at optimizing complex societal and economic infrastructure."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Intense coalition maneuvers and legislative expansion debates test governance",
+      "summary": "Democratic institutions experienced notable friction as major legislative overhauls and high-stakes coalition building dominated national politics. In Israel, intense negotiations approached critical deadlines, while India advanced major legislative structural adjustments regarding parliamentary size and representation.",
+      "regions": [
+        {
+          "name": "Jerusalem, Israel",
+          "lat": 31.7683,
+          "lng": 35.2137,
+          "severity": "yellow",
+          "detail": "Opposition leaders neared critical coalition formation deadlines while citizens protested potential political alignments outside the legislature."
+        },
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "Parliamentary chambers debated comprehensive constitutional amendments designed to alter constituency structures and assembly sizes."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "IOM calls for urgent reintegration support as migration patterns shift in Venezuela",
+      "summary": "Humanitarian agencies are grappling with shifting displacement patterns, notably in South America where increasing numbers of returning citizens require critical long-term structural support. Vulnerabilities in conflict-affected regions like Yemen also continue to demand urgent international aid interventions.",
+      "regions": [
+        {
+          "name": "Caracas, Venezuela",
+          "lat": 10.4806,
+          "lng": -66.9036,
+          "severity": "yellow",
+          "detail": "International Organization for Migration leadership urged donors to scale up housing and employment support for rising numbers of returning citizens."
+        },
+        {
+          "name": "Taiz, Yemen",
+          "lat": 13.5779,
+          "lng": 44.0215,
+          "severity": "red",
+          "detail": "Local populations continued facing severe water scarcity crises and structural devastation from protracted conflict."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
