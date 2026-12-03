@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-03",
+  "timestamp": 1796277818748,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Intensified shelling and strategic strikes escalate European and Middle Eastern fronts",
+      "summary": "Active hostilities continue to drive severe humanitarian and structural destruction, highlighted by recent heavy bombardments affecting urban infrastructure in Ukraine. Meanwhile, cross-border strikes persist across the Middle East despite ongoing diplomatic containment efforts.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Recent Russian missile and shrapnel strikes heavily damaged diplomatic and urban infrastructure, underscoring persistent threats to the capital."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "State leadership continues to direct military campaigns and border security crackdowns, intensifying the prolonged regional conflict."
+        },
+        {
+          "name": "Beirut, Lebanon",
+          "lat": 33.8886,
+          "lng": 35.4955,
+          "severity": "yellow",
+          "detail": " Sporadic security incidents and regional fallout persist despite efforts to anchor a lasting ceasefire."
+        },
+        {
+          "name": "Tel Aviv, Israel",
+          "lat": 32.0853,
+          "lng": 34.7818,
+          "severity": "yellow",
+          "detail": "Defense forces maintain high alert status amid ongoing multi-front strategic postures and international diplomatic friction."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Global observances meet mounting digital privacy and migration crises",
+      "summary": "As the international community marks anniversaries protecting vulnerable populations, systemic challenges persist with high-profile maritime migrant tragedies off West Africa. Concurrently, growing concerns over personal data exposure and corporate AI accountability spark urgent regulatory responses.",
+      "regions": [
+        {
+          "name": "Nouakchott, Mauritania",
+          "lat": 18.0735,
+          "lng": -15.9582,
+          "severity": "red",
+          "detail": "Following a tragic migrant boat disaster leaving over 100 feared dead, agencies are urging stronger cooperation along the Atlantic route."
+        },
+        {
+          "name": "New York City, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "green",
+          "detail": "The United Nations hosted high-level virtual sessions commemorating the 20th anniversary of the Convention on the Rights of Persons with Disabilities."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "Authorities issued cyber-preparedness guidelines urging citizens to fortify digital security practices against rising systemic vulnerabilities."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe atmospheric rivers and heavy floods batter North America",
+      "summary": "A powerful and destructive storm system slammed Southern California and neighboring regions with torrential downpours, triggering widespread flash floods and life-threatening mudslides. Simultaneously, northern territories face unseasonal weather patterns as nations roll out revised climate transition agendas.",
+      "regions": [
+        {
+          "name": "Los Angeles, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "red",
+          "detail": "A monster storm system dumped record rainfall, causing severe flash flooding, road closures, and emergency evacuations."
+        },
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "green",
+          "detail": "Federal leadership released updated domestic climate transition targets alongside municipal consultations."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Ebola mortality concerns rise as conflict impedes containment efforts",
+      "summary": "Public health agencies are grappling with severe regional outbreaks, notably in Central Africa where conflict zones obstruct vital medical interventions. Meanwhile, European health sectors report stabilization in certain pharmaceutical supply chains but remain vigilant against seasonal pressures.",
+      "regions": [
+        {
+          "name": "Kinshasa, Democratic Republic of the Congo",
+          "lat": -4.4419,
+          "lng": 15.2663,
+          "severity": "red",
+          "detail": "Ebola-related fatalities surpassed 6,000 as ongoing regional conflict severely restricts medical personnel and resource deployment."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "green",
+          "detail": "Reports indicate gradual improvements in domestic pharmaceutical supplies for critical pancreatic treatments."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Persistent food insecurity and strategic trade tensions strain markets",
+      "summary": "The UN Food and Agriculture Organization released stark reports indicating that hundreds of millions continue to suffer from hunger despite macro production gains. International commerce remains jittery as nations navigate complex cross-border tariffs and economic risk warnings.",
+      "regions": [
+        {
+          "name": "Rome, Italy",
+          "lat": 41.9028,
+          "lng": 12.4964,
+          "severity": "yellow",
+          "detail": "The FAO published its annual comprehensive evaluation highlighting persistent global structural food access inequalities."
+        },
+        {
+          "name": "Washington, United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Commercial advisors and policymakers adjusted risk assessments regarding shifting trade dynamics and corporate exposures with Asia."
+        },
+        {
+          "name": "Niamey, Niger",
+          "lat": 13.5116,
+          "lng": 2.1254,
+          "severity": "green",
+          "detail": "The IMF concluded its latest structural review under the Extended Credit Facility, noting stable macroeconomic adjustments."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Far-right electoral gains and high-stakes political trials test institutions",
+      "summary": "Democratic systems face shifting parliamentary dynamics following major conservative and far-right electoral breakthroughs in Europe. In Southeast Asia, unprecedented high-level judicial proceedings continue to test institutional checks and balances.",
+      "regions": [
+        {
+          "name": "Madrid, Spain",
+          "lat": 40.4168,
+          "lng": -3.7038,
+          "severity": "yellow",
+          "detail": "The conservative party moved toward potential coalition formations with far-right factions following recent polarized parliamentary elections."
+        },
+        {
+          "name": "Manila, Philippines",
+          "lat": 14.5995,
+          "lng": 120.9842,
+          "severity": "yellow",
+          "detail": "The historic impeachment trial of the sitting vice president proceeded through intensive witness testimonies."
+        },
+        {
+          "name": "Tallinn, Estonia",
+          "lat": 59.437,
+          "lng": 24.7536,
+          "severity": "yellow",
+          "detail": "Border closures and strict security-driven movement curbs reshaped routine civic life for border-adjacent communities."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Severe flooding compounds widespread displacement and hunger crises",
+      "summary": "Humanitarian agencies report compounding emergencies as extreme weather events displace vulnerable populations in regions already strained by conflict. Resource constraints continue to hinder comprehensive relief delivery across multiple active crisis zones.",
+      "regions": [
+        {
+          "name": "Gaza City, Palestine",
+          "lat": 31.5017,
+          "lng": 34.4668,
+          "severity": "red",
+          "detail": "Heavy seasonal flooding severely disrupted makeshift encampments and worsened dire living conditions for displaced civilians."
+        },
+        {
+          "name": "Maputo, Mozambique",
+          "lat": -25.9692,
+          "lng": 32.5732,
+          "severity": "yellow",
+          "detail": "Humanitarian organizations mobilized resources to address acute local displacement triggered by compounding environmental shocks."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
