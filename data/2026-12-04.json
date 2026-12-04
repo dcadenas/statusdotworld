@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-04",
+  "timestamp": 1796364160393,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Ongoing High-Intensity Hostilities and Heavy Casualties in Eastern Europe",
+      "summary": "Active warfare in Ukraine continues to generate massive daily casualties and profound infrastructure devastation. Meanwhile, regional tensions and maritime skirmishes persist in the Middle East.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The General Staff reported severe ongoing personnel and equipment losses as daily military engagements continue."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Direct command decisions maintain active military operations and deep-strike strategies across the border."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Iranian leadership addressed economic strains and naval actions amid heightened confrontation in the Persian Gulf."
+        },
+        {
+          "name": "Muscat, Oman",
+          "lat": 23.5859,
+          "lng": 58.4059,
+          "severity": "yellow",
+          "detail": "Maritime security concerns heightened following reports of tanker damage from mines off the nearby coast."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Digital Breaches and Pressures on Dissidents Spark Global Privacy Concerns",
+      "summary": "Government data systems faced significant unauthorized disclosures, while domestic crackdowns and monitoring of journalists continued to restrict civic expression in multiple jurisdictions.",
+      "regions": [
+        {
+          "name": "Bangkok, Thailand",
+          "lat": 13.7563,
+          "lng": 100.5018,
+          "severity": "yellow",
+          "detail": "Authorities launched an urgent cyber investigation following a major data leak exposing government records."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": "Independent journalists and domestic critics continue to face intensive monitoring and security service scrutiny."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "WMO Confirms Record-Breaking El Niño Extending into 2027",
+      "summary": "The World Meteorological Organization issued updates confirming that the historic El Niño event will persist well into next year, driving severe regional droughts and flooding risks.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "red",
+          "detail": "The WMO announced that the strongest El Niño event since modern records began will continue through March 2027."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Global Health Authorities Raise Alarms Over Expanding Arboviral Risks",
+      "summary": "The World Health Organization warned of surging transmission rates for dengue, chikungunya, and Zika driven by shifting vectors and climate factors.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "yellow",
+          "detail": "WHO published comprehensive global strategic guidance to combat the expanding threat of Aedes-borne arboviruses."
+        },
+        {
+          "name": "Khartoum, Sudan",
+          "lat": 15.5007,
+          "lng": 32.5599,
+          "severity": "red",
+          "detail": "Ongoing attacks on medical infrastructure severely disrupt critical lifesaving operations like dialysis and surgeries."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Severe Inflation and Resource Shortages Strain Middle Eastern Economies",
+      "summary": "Currency depreciation and domestic energy shortages continue to severely impact everyday living standards and economic stability in constrained regions.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "The national currency fell heavily against the dollar amid severe domestic gas shortages and internal rationing."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Political Polarization and Accountability Debates Escalate",
+      "summary": "Internal political friction intensified as lawmakers questioned transparency following state cybersecurity failures and administrative disputes.",
+      "regions": [
+        {
+          "name": "Bangkok, Thailand",
+          "lat": 13.7563,
+          "lng": 100.5018,
+          "severity": "yellow",
+          "detail": "Parliamentary opposition pressed government representatives over accountability regarding state digital infrastructure vulnerabilities."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Ongoing political friction and administrative oversight debates continued to shape federal leadership discussions."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "UN Condemns Strike on Aid Guesthouse Amid Deepening Sudan Crisis",
+      "summary": "Humanitarian operations faced direct kinetic threats as a drone strike hit an aid guesthouse in Sudan, compounding the world's largest internal displacement crisis.",
+      "regions": [
+        {
+          "name": "Nyala, Sudan",
+          "lat": 12.05,
+          "lng": 24.8833,
+          "severity": "red",
+          "detail": "A humanitarian guesthouse was struck by a drone, prompting sharp international condemnation from United Nations officials."
+        },
+        {
+          "name": "Khartoum, Sudan",
+          "lat": 15.5007,
+          "lng": 32.5599,
+          "severity": "red",
+          "detail": "Millions remain internally displaced and heavily dependent on constrained humanitarian aid amid active conflict."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
