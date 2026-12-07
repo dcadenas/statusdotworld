@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-07",
+  "timestamp": 1796623407132,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Global arms revenues hit record high amid intense ongoing conflicts",
+      "summary": "SIPRI released data showing the top 100 arms-producing companies reached a record $766 billion in revenue amid sustained global demand. Meanwhile, active hostilities and aerial strikes continue to heavily impact regions like Ukraine, keeping international tensions high.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Continued daytime and infrastructure strikes maintain high civilian casualties and structural devastation."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Directing ongoing military campaigns and sustaining record defense production levels."
+        },
+        {
+          "name": "Strait of Hormuz, Iran",
+          "lat": 26.5667,
+          "lng": 56.25,
+          "severity": "yellow",
+          "detail": "Strategic shipping lanes face heightened readiness and localized military friction."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Amnesty and UN bodies flag severe rights risks in migration and war",
+      "summary": "International organizations raised major concerns over proposed external migration 'return hubs' posing severe human rights risks. Concurrently, world leaders gathered in Jordan for the High-Level Conference on Humanity in War to reinforce international humanitarian law.",
+      "regions": [
+        {
+          "name": "Dead Sea, Jordan",
+          "lat": 31.559,
+          "lng": 35.545,
+          "severity": "yellow",
+          "detail": "Leaders gathered for the High-Level Conference on Humanity in War to address violations of international law."
+        },
+        {
+          "name": "Kigali, Rwanda",
+          "lat": -1.9441,
+          "lng": 30.0619,
+          "severity": "yellow",
+          "detail": "Scrutiny intensifies over proposed offshore migration processing hubs and human rights safeguards."
+        },
+        {
+          "name": "Hong Kong, China",
+          "lat": 22.3193,
+          "lng": 114.1694,
+          "severity": "yellow",
+          "detail": "Health authorities launched a formal data breach probe involving a major local hospital."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "WMO confirms record-breaking El Niño will persist into 2027",
+      "summary": "The World Meteorological Organization announced that the strongest El Niño event since modern record-keeping will continue until at least March 2027. The sustained extreme conditions are driving severe floods, droughts, and disruptions across global agricultural supply chains.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "red",
+          "detail": "The WMO issued definitive updates warning of prolonged climate disruptions through early 2027."
+        },
+        {
+          "name": "Nairobi, Kenya",
+          "lat": -1.2921,
+          "lng": 36.8219,
+          "severity": "red",
+          "detail": "East Africa faces acute climate-induced flood and drought management emergencies."
+        },
+        {
+          "name": "Suva, Fiji",
+          "lat": -18.1416,
+          "lng": 178.4419,
+          "severity": "red",
+          "detail": "Pacific island communities brace for extended marine ecosystem stress and intense weather shifts."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Deadly fighting halts Ebola response in DRC as Namibia eliminates trachoma",
+      "summary": "The WHO reported that escalating armed violence in the eastern Democratic Republic of the Congo has killed aid drivers and severely derailed the Ebola virus outbreak response. Conversely, Namibia marked a major public health victory by successfully eliminating trachoma.",
+      "regions": [
+        {
+          "name": "Goma, Democratic Republic of the Congo",
+          "lat": -1.6585,
+          "lng": 29.2205,
+          "severity": "red",
+          "detail": "Insecurity and deadly attacks on aid workers have critically paralyzed local Ebola containment operations."
+        },
+        {
+          "name": "Windhoek, Namibia",
+          "lat": -22.5609,
+          "lng": 17.0658,
+          "severity": "green",
+          "detail": "Officially validated by the WHO for successfully eliminating trachoma as a public health problem."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global supply chains and economies strain under extreme weather and costs",
+      "summary": "Unprecedented climate pressures from the ongoing El Niño event continue to heavily damage agricultural infrastructure and trade supply chains. Meanwhile, industrial defense spending surges globally, shifting capital allocation priorities worldwide.",
+      "regions": [
+        {
+          "name": "Stockholm, Sweden",
+          "lat": 59.3293,
+          "lng": 18.0686,
+          "severity": "yellow",
+          "detail": "SIPRI data highlights massive capital concentration into the global defense and arms manufacturing sector."
+        },
+        {
+          "name": "Buenos Aires, Argentina",
+          "lat": -34.6037,
+          "lng": -58.3816,
+          "severity": "yellow",
+          "detail": "Agricultural export sectors grapple with structural macroeconomic stress exacerbated by regional weather shocks."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Close parliamentary election results underline political fractures in Cyprus",
+      "summary": "Post-election assessments from Northern Cyprus show tight legislative results with the Republican Turkish Party winning a narrow plurality, reflecting ongoing political polarization. Globally, institutional checks and balances face continuing rhetorical and structural friction.",
+      "regions": [
+        {
+          "name": "Nicosia, Cyprus",
+          "lat": 35.1856,
+          "lng": 33.3823,
+          "severity": "yellow",
+          "detail": "Parliamentary election results finalized with tight margins leaving governance alignment finely balanced."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Escalating conflict zones threaten aid delivery and humanitarian workers",
+      "summary": "Humanitarian operations face severe blockades as violence in central African conflict zones claims the lives of logistics personnel. International efforts are pivoting toward bolstering humanitarian law frameworks to protect vulnerable populations in active war zones.",
+      "regions": [
+        {
+          "name": "Bukavu, Democratic Republic of the Congo",
+          "lat": -2.5083,
+          "lng": 28.8603,
+          "severity": "red",
+          "detail": "Relief logistics face severe obstructions following the targeted killings of humanitarian supply drivers."
+        },
+        {
+          "name": "Amman, Jordan",
+          "lat": 31.9454,
+          "lng": 35.9284,
+          "severity": "yellow",
+          "detail": "Hosting international emergency consultations to safeguard relief operations and aid workers in conflict areas."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
