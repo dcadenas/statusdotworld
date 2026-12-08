@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-08",
+  "timestamp": 1796709765792,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Intense strikes and heavy winter weather compound ongoing conflict in Ukraine and Gaza",
+      "summary": "Active hostilities and severe humanitarian strain persist across major conflict zones. In Ukraine, international platforms reiterated opposition to territorial changes by force as diplomatic alignment continues, while severe winter weather and ongoing bombardments worsen conditions in Gaza.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The capital remains a primary target for aerial strikes, maintaining heightened air-defense alerts."
+        },
+        {
+          "name": "Gaza City, Gaza",
+          "lat": 31.5,
+          "lng": 34.4667,
+          "severity": "red",
+          "detail": "Heavy seasonal rains have severely flooded displacement camps, compounding crisis conditions amid stalled truce talks."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "Hosted international discussions emphasizing long-term backing for Ukraine's sovereignty and territorial integrity."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Directing ongoing military operations and facing mounting international diplomatic friction over infrastructure strikes."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Global scrutiny grows over technological accountability and surveillance controls",
+      "summary": "Civil liberties organizations and regulators are intensifying focus on digital surveillance, corporate transparency, and compliance gaps. Institutional adjustments in technology governance underscore the ongoing friction between digital scaling and safeguarding user rights.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Legislators and regulators increased oversight on corporate tech governance and internal financial controls."
+        },
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "green",
+          "detail": "Advanced preparation for overarching trade and tech cooperation frameworks balancing industrial and citizen interests."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe flooding and intense storms impact vulnerable regions across multiple continents",
+      "summary": "Extreme weather events continue to trigger emergencies globally. In South America, long-term El Niño-associated flooding has severely impacted hundreds of thousands of residents, while severe tornadoes and storms caused widespread structural damage across the southern United States.",
+      "regions": [
+        {
+          "name": "Quito, Ecuador",
+          "lat": -0.1807,
+          "lng": -78.4678,
+          "severity": "red",
+          "detail": "The national risk management authority reported extensive casualties and infrastructure devastation from prolonged heavy rainfall."
+        },
+        {
+          "name": "Siloam Springs, Arkansas",
+          "lat": 36.1834,
+          "lng": -94.545,
+          "severity": "red",
+          "detail": "An EF3 tornado heavily damaged hundreds of residential and commercial properties, prompting a state emergency declaration."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Indian health authorities deploy rapid response teams following localized Nipah virus cases",
+      "summary": "Public health authorities are managing a localized viral threat after suspected Nipah virus fatalities were recorded in southern India. Central health ministries dispatched multidisciplinary response teams and implemented containment protocols, including halting local toddy sales.",
+      "regions": [
+        {
+          "name": "Jagtial, India",
+          "lat": 18.7984,
+          "lng": 78.7845,
+          "severity": "yellow",
+          "detail": "Local administration suspended toddy sales and enforced containment after suspected Nipah virus deaths were registered."
+        },
+        {
+          "name": "Hyderabad, India",
+          "lat": 17.385,
+          "lng": 78.4867,
+          "severity": "yellow",
+          "detail": "State health infrastructure coordinated with mobile BSL-3 laboratory deployments to accelerate diagnostic testing."
+        },
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "Union Health Ministry directed nationwide surveillance coordination and emergency logistical aid to affected states."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Major tech volatility and preparations for historic trade agreements mark markets",
+      "summary": "Global financial markets are reacting to corporate reporting hurdles for major technology firms alongside significant institutional strides toward large-scale trade integration. European and Indian delegations are advancing preparations to formalize a massive bilateral trade pact.",
+      "regions": [
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "green",
+          "detail": "EU member states advanced administrative procedures to formalize a landmark free trade agreement with India."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Tech sector equities experienced downward pressure following delayed financial reporting notices and internal control disclosures."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "green",
+      "headline": "Stable institutional norms prevail with routine diplomatic engagements scheduled",
+      "summary": "Democratic processes and institutional governance globally remain relatively steady today without major new domestic political upheavals. Ongoing diplomatic tours and legislative calendars proceed as planned across major democracies.",
+      "regions": [
+        {
+          "name": "Prague, Czech Republic",
+          "lat": 50.0755,
+          "lng": 14.4378,
+          "severity": "green",
+          "detail": "Preparing for bilateral diplomatic visits focused on strategic innovation partnerships and democratic collaboration."
+        },
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "green",
+          "detail": "Advancing standard legislative procedures and planning upcoming international bilateral economic frameworks."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Humanitarian agencies scale up emergency flood and winter response in Gaza",
+      "summary": "Relief organizations are heavily engaged in emergency interventions following severe winter storms that flooded tent encampments and displaced populations. UN agencies and humanitarian partners have carried out hundreds of urgent flood-response operations to assist vulnerable groups.",
+      "regions": [
+        {
+          "name": "Gaza City, Gaza",
+          "lat": 31.5,
+          "lng": 34.4667,
+          "severity": "red",
+          "detail": "Humanitarians executed hundreds of flood-mitigation interventions to assist families displaced by severe storm waters."
+        },
+        {
+          "name": "Sana'a, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Ongoing acute food insecurity and severe resource shortages continue to drive critical humanitarian relief needs."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
