@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-09",
+  "timestamp": 1796796189368,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Houthi strikes hit iconic Riyadh skyscrapers amid regional escalations",
+      "summary": "Tensions in the Middle East escalated further as Houthi missile and drone attacks targeted landmark infrastructure in Saudi Arabia, striking the Kingdom Tower in Riyadh following previous hits on the Faisaliah Tower. Meanwhile, ongoing conflicts involving Iran and regional actors continue to strain infrastructure and civilian security.",
+      "regions": [
+        {
+          "name": "Riyadh, Saudi Arabia",
+          "lat": 24.7136,
+          "lng": 46.6753,
+          "severity": "red",
+          "detail": "The iconic 99-story Kingdom Tower was struck by a suspected Houthi projectile, causing major structural damage and multiple injuries."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": "Iran declared a public holiday to conserve fuel as natural gas shortages worsened due to prior infrastructure damage from military strikes."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "New decrees tighten state control over digital private information",
+      "summary": "Governments continue to grapple with balancing national security and digital privacy, with new regulatory frameworks expanding state oversight over private data systems. Tech governance discussions highlight growing friction around surveillance capabilities and surveillance tech deployment.",
+      "regions": [
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "yellow",
+          "detail": "New executive decrees expanded federal government control over private information systems and data handling networks."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Rapid renewable energy growth brings complex climate insurance risks",
+      "summary": "The global acceleration of wind and solar capacity is exposing infrastructure to mounting climate and operational hazards, ranging from extreme desert hailstorms to severe offshore turbine losses. Insurers note that larger, higher-value assets require a proactive pivot toward loss-prevention strategies.",
+      "regions": [
+        {
+          "name": "Frankfurt, Germany",
+          "lat": 50.1109,
+          "lng": 8.6821,
+          "severity": "yellow",
+          "detail": "Allianz Commercial released data showing major spikes in renewable energy project exposures and average offshore wind losses."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Museum archives unlock novel pathways for toxicology and health research",
+      "summary": "Global public health and scientific research remain stable, with researchers uncovering innovative methods to extract venom composition data from decades-old museum specimens. This breakthrough reduces reliance on live animal extraction and expands therapeutic and antivenom development pipelines.",
+      "regions": [
+        {
+          "name": "Wollongong, Australia",
+          "lat": -34.4278,
+          "lng": 150.8931,
+          "severity": "green",
+          "detail": "University of Wollongong scientists successfully demonstrated that preserved museum snake specimens can yield complete venom profiles."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Energy rationing and supply chain strains impact industrial markets",
+      "summary": "Energy scarcity and geopolitical fragmentation continue to buffet local economies, forcing emergency shutdowns and fuel conservation measures. At the same time, nations are racing to scale up resilient industrial networks through advanced technology investments.",
+      "regions": [
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "green",
+          "detail": "Samsung and major telecom operators advanced AI-native 6G and industrial AI RAN deployments to boost industrial automation."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Far-right party gains unprecedented state power in German regional vote",
+      "summary": "Democratic institutions in Europe face fresh tests as far-right political movements secure historic regional leadership positions. Observers are closely monitoring potential shifts in governance norms and institutional stability within affected states.",
+      "regions": [
+        {
+          "name": "Magdeburg, Germany",
+          "lat": 52.1205,
+          "lng": 11.6276,
+          "severity": "yellow",
+          "detail": "The Alternative for Germany (AfD) party took power in a German state parliament for the first time since World War II."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Fuel and utility shortages strain civilian populations amid conflict zones",
+      "summary": "Humanitarian conditions remain strained in areas experiencing infrastructure destruction and harsh winter energy deficits. Relief efforts are challenged by restricted resource availability and ongoing security bottlenecks.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": " Nationwide closures and emergency public holidays were enacted to protect civilian heating reserves amid natural gas supply shortfalls."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
