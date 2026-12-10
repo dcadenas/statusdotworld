@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-10",
+  "timestamp": 1796882603943,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Rising Tensions and Strategic Posturing Surrounding Iran",
+      "summary": "Geopolitical strains escalated as U.S. leadership and military figures discussed potential actions regarding Iranian nuclear sites, compounding ongoing regional anxieties. Heightened strategic friction underscores deep-seated risks of direct conflict in the Middle East.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "U.S. leadership publicly addressed potential military options concerning nuclear facilities, signaling heightened strategic pressure."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "The capital faced intense rhetorical escalation and surveillance threats regarding its strategic installations."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Global Digital Regulatory Scrutiny and Campus Equity Debates",
+      "summary": "Governments and regulatory bodies advanced scrutiny over technology companies, artificial intelligence chips, and corporate governance models. Concurrently, administrative reviews of institutional equity and campus regulations sparked public dialogue regarding rights and protections.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "Public feedback was solicited on updated university regulations concerning campus equity and inclusion standards."
+        },
+        {
+          "name": "San Jose, United States",
+          "lat": 37.3382,
+          "lng": -121.8863,
+          "severity": "yellow",
+          "detail": "Major technology firms faced increased governance and semiconductor export compliance scrutiny."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Record Global Temperatures Stoked Alarm Ahead of G20",
+      "summary": "The European Union's climate service announced that global average temperatures surpassed 2 degrees Celsius above pre-industrial levels for the first time in November, placing 2026 on track to rival record heat. This milestone coincided with new global data showing overwhelming public support for clean energy transitions as leaders gathered for the G20 summit.",
+      "regions": [
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "G20 leaders converged to address international economic frameworks alongside overwhelming global public demand for climate action."
+        },
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "red",
+          "detail": "The Copernicus Climate Change Service reported record-breaking monthly temperature anomalies exceeding the 2C threshold."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Public Health Authorities Monitor Ongoing Disease Cases and Safety",
+      "summary": "Health agencies maintained vigilance over infectious disease containment, including localized measles tracking and preventive healthcare measures. Public institutions continued focusing on regional sanitation access and vaccine distribution infrastructure.",
+      "regions": [
+        {
+          "name": "Columbia, United States",
+          "lat": 34.0007,
+          "lng": -81.0348,
+          "severity": "yellow",
+          "detail": "Health officials responded to localized measles tracking cases, reinforcing community vaccination protocols."
+        },
+        {
+          "name": "Mumbai, India",
+          "lat": 19.076,
+          "lng": 72.8777,
+          "severity": "green",
+          "detail": "Local authorities expanded school hygiene programs and mandatory menstrual health provisions."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Markets Adjust to Central Bank Policies and High-Profile Corporate Shifts",
+      "summary": "Financial markets reacted to shifting monetary policies and corporate restructuring announcements, including fallout from major merger discussions. Regulatory agencies convened to reinforce capitalization standards and payment stablecoin frameworks.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "The FDIC board met to address capital rules, financial institution ratings, and stablecoin issuance standards."
+        },
+        {
+          "name": "Austin, United States",
+          "lat": 30.2672,
+          "lng": -97.7431,
+          "severity": "yellow",
+          "detail": "Major equities experienced downward pressure following the breakdown of high-profile corporate merger talks."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Electoral Integrity and Institutional Pressures Draw Scrutiny",
+      "summary": "Reports of investigative findings regarding voter list manipulation and institutional pressures highlighted ongoing fragilities in democratic processes. Stakeholders continued to debate the security and transparency of electoral administration systems.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "Investigations uncovered irregularities involving voter database management in municipal electoral zones."
+        },
+        {
+          "name": "Prague, Czech Republic",
+          "lat": 50.0755,
+          "lng": 14.4378,
+          "severity": "green",
+          "detail": "Diplomatic tours aimed at reinforcing stable international governance and multilateral cooperation commenced."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Sustained Regional Inundation and Displacement Strain Resources",
+      "summary": "Humanitarian operations remained focused on chronic seasonal flooding and protracted displacement crises across vulnerable regions. Aid organizations worked to deliver essential relief supplies amidst persistent logistical and weather-related constraints.",
+      "regions": [
+        {
+          "name": "Juba, South Sudan",
+          "lat": 4.8594,
+          "lng": 31.5713,
+          "severity": "yellow",
+          "detail": "Persistent inundation within the Sudd wetlands continued to cause localized displacement and distress."
+        },
+        {
+          "name": "Nairobi, Kenya",
+          "lat": -1.2921,
+          "lng": 36.8219,
+          "severity": "yellow",
+          "detail": "Relief coordinators monitored regional rainfall deficits and food security vulnerabilities across East Africa."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
