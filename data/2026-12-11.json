@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-11",
+  "timestamp": 1796968997615,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "yellow",
+      "headline": "US government shutdown threats loom over military and foreign aid",
+      "summary": "As a crucial December 11 federal funding deadline approaches, threats of a U.S. government shutdown have raised serious concerns over potential disruptions to overseas troop placements and military assistance to Ukraine. Meanwhile, tactical escalations continue globally, including heightened maritime tensions involving Venezuelan waters.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Congress faced a strict December 11 funding deadline to avert a government shutdown that could impact defense operations."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Officials monitored potential cuts to foreign intelligence and military aid tied to the looming U.S. budget battle."
+        },
+        {
+          "name": "Caracas, Venezuela",
+          "lat": 10.4806,
+          "lng": -66.9036,
+          "severity": "red",
+          "detail": "Tensions escalated following reported maritime seizures involving oil tankers amid ongoing geopolitical friction."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "DHS terminates family reunification parole programs amid policy shifts",
+      "summary": "The U.S. Department of Homeland Security enacted sweeping terminations of categorical family reunification parole loopholes affecting multiple Latin American nations. Concurrently, regional social and religious protests emerged internationally over civil liberties and religious administrative rulings.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "The Department of Homeland Security officially terminated categorical family reunification parole pathways effective December 11."
+        },
+        {
+          "name": "Madurai, India",
+          "lat": 9.9252,
+          "lng": 78.1198,
+          "severity": "yellow",
+          "detail": "Protests were staged by Muslim groups opposing judicial restrictions on religious symbol displays at local historical sites."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "G20 climate sentiment studies highlight tension with fossil fuel pushes",
+      "summary": "New global research released ahead of the G20 meetings reveals strong public backing for clean energy transitions, contrasting sharply with recent political rollbacks and stalled consensus. Severe weather preparedness and regional storm threats continue to place vulnerable coastal areas on high alert.",
+      "regions": [
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "Leaders gathered to review new multinational data demonstrating overwhelming public support for aggressive climate action."
+        },
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "yellow",
+          "detail": "The fallout from complex international climate negotiations continued to reverberate through global environmental policy circles."
+        },
+        {
+          "name": "Los Angeles, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "red",
+          "detail": "Emergency preparations and evacuations were initiated in response to severe incoming storm systems and flooding risks."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Global health agencies target regional resilience and emergency tracking",
+      "summary": "Public health operations remain stable globally, with international organizations rolling out updated humanitarian health situation updates and disaster risk tracking for vulnerable regions. No major new pandemic outbreaks were reported on this date.",
+      "regions": [
+        {
+          "name": "Juba, South Sudan",
+          "lat": 4.8594,
+          "lng": 31.5713,
+          "severity": "yellow",
+          "detail": "Health agencies issued weekly situation updates monitoring ongoing localized health emergencies and intervention needs."
+        },
+        {
+          "name": "Amman, Jordan",
+          "lat": 31.9454,
+          "lng": 35.9284,
+          "severity": "green",
+          "detail": "Researchers released comprehensive landscape analyses to bolster disaster risk reduction and early warning health systems."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Nvidia stock falls on export fine risks as broader markets soften",
+      "summary": "Global markets experienced a downturn influenced by regulatory pressures on tech sector exports and compliance disclosures. Meanwhile, government policy developments and legislative budget maneuvers created economic jitters in North America.",
+      "regions": [
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Major stock indices dropped as tech giants faced potential material fines tied to strict international export controls."
+        },
+        {
+          "name": "Taipei, Taiwan",
+          "lat": 25.033,
+          "lng": 121.5654,
+          "severity": "yellow",
+          "detail": "Local manufacturing and supply chains felt the ripple effects of tightened U.S. technology compliance checks and financial penalties."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Executive regulatory changes spark intense domestic institutional debates",
+      "summary": "Democratic governance structures saw friction driven by sudden executive regulatory changes, public comment rule rollbacks, and tight legislative standoffs. Debates over executive overreach versus legislative oversight remained central in parliamentary and congressional discussions.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Federal agencies enacted final rule rollbacks on early childhood programs, triggering intense debate over administrative procedures."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "UNICEF marks milestone as millions remain vulnerable to displacement",
+      "summary": "Humanitarian organizations marked decades of child protection initiatives while emphasizing that millions remain exposed to active conflicts, poverty, and severe weather displacement. Localized emergency responses continue across active displacement zones in the Middle East and Africa.",
+      "regions": [
+        {
+          "name": "Sana'a, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Rapid response mechanism displacement data highlighted ongoing acute humanitarian needs and shelter shortages."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "green",
+          "detail": "UNICEF marked its 80th anniversary by calling attention to persistent global vulnerabilities driven by conflict and climate hazards."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
