@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-12",
+  "timestamp": 1797055383342,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "yellow",
+      "headline": "Putin and Trump discuss holiday ceasefires; Middle East infrastructure hit",
+      "summary": "Russian President Vladimir Putin proposed temporary holiday ceasefires in Ukraine during talks with US President Donald Trump. Meanwhile, the IEA reported that global oil output fell sharply as energy infrastructure strikes in the Middle East and Russia escalated.",
+      "regions": [
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "yellow",
+          "detail": "Russian leadership proposed holiday ceasefires in Ukraine during discussions with US counterparts."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "US administration engaged in diplomatic talks regarding proposed holiday truces in Eastern Europe."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Ongoing conflict and energy infrastructure attacks continued to heavily impact regional stability."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "red",
+      "headline": "Targeted attack on Milwaukee mosque and global passport data exposure",
+      "summary": "A fatal targeted shooting at an Islamic center in Milwaukee shocked communities amid rising anti-Muslim rhetoric. Concurrently, a major cybersecurity breach exposed millions of personal records and passport details across multiple countries.",
+      "regions": [
+        {
+          "name": "Milwaukee, United States",
+          "lat": 43.0389,
+          "lng": -87.9065,
+          "severity": "red",
+          "detail": "A targeted shooting at the Islamic Dawah Center left two people dead, including the gunman."
+        },
+        {
+          "name": "Abuja, Nigeria",
+          "lat": 9.0765,
+          "lng": 7.3986,
+          "severity": "yellow",
+          "detail": "Immigration database vulnerabilities exposed millions of records in a wide-reaching data leak."
+        },
+        {
+          "name": "Lusaka, Zambia",
+          "lat": -15.3875,
+          "lng": 28.3228,
+          "severity": "yellow",
+          "detail": "National passport and citizen data systems were impacted by an international security exposure."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Tropical storm emergency extended; open-source flood forecasting launched",
+      "summary": "Hawaii extended its disaster emergency relief period due to lingering severe impacts from prior tropical storms. Meanwhile, vulnerable tropical nations rolled out a new open-source flood forecasting system to better anticipate weather disasters.",
+      "regions": [
+        {
+          "name": "Honolulu, United States",
+          "lat": 21.3069,
+          "lng": -157.8583,
+          "severity": "yellow",
+          "detail": "State authorities extended emergency proclamations to manage ongoing recovery from tropical weather disasters."
+        },
+        {
+          "name": "St. John's, Antigua and Barbuda",
+          "lat": 17.1167,
+          "lng": -61.8469,
+          "severity": "green",
+          "detail": "Implemented a new operational urban flood forecasting system to improve early warnings."
+        },
+        {
+          "name": "Port-au-Prince, Haiti",
+          "lat": 18.5944,
+          "lng": -72.3074,
+          "severity": "yellow",
+          "detail": "Adopted modern open-source flood monitoring tools to address high vulnerability to extreme weather."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "red",
+      "headline": "DRC Ebola outbreak surges past 13,000 cases while Japan pledges CEPI funds",
+      "summary": "The UN warned that the severe Ebola outbreak in the Democratic Republic of the Congo continues to accelerate with over 13,000 confirmed cases. On a positive note, Japan pledged $260 million to CEPI at a high-level forum in Tokyo to bolster global pandemic defenses.",
+      "regions": [
+        {
+          "name": "Kinshasa, Democratic Republic of the Congo",
+          "lat": -4.4419,
+          "lng": 15.2663,
+          "severity": "red",
+          "detail": "Confirmed Ebola cases surpassed 13,000 with nearly 6,500 deaths, showing no signs of slowing down."
+        },
+        {
+          "name": "Tokyo, Japan",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "severity": "green",
+          "detail": "The government pledged significant financial backing to global epidemic preparedness and universal health coverage."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "yellow",
+          "detail": "WHO highlighted ongoing pressures and financing gaps facing global disease eradication efforts like malaria."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global oil demand contracts and supply disruptions tighten markets",
+      "summary": "The IEA released its December report showing global oil demand and output contracting due to supply chain disruptions and infrastructure attacks. Meanwhile, the US Senate successfully passed a bill to fund the government and avert a shutdown.",
+      "regions": [
+        {
+          "name": "Paris, France",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "severity": "yellow",
+          "detail": "The International Energy Agency published data highlighting a contraction in global oil demand and supply."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "The Senate passed legislation to fund federal operations through March, preventing a partial government shutdown."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "French government survives no-confidence votes over budget legislation",
+      "summary": "The French National Assembly defeated multiple cross-party no-confidence motions brought after the government forced a social security budget bill through parliament without a vote. Concerns over democratic norms and institutional friction persist across various nations.",
+      "regions": [
+        {
+          "name": "Paris, France",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "severity": "yellow",
+          "detail": "Parliamentary no-confidence motions narrowly failed after the government utilized constitutional powers to bypass a vote."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Escalating gang violence displaces thousands in Haiti's capital",
+      "summary": "Intensifying armed violence in Port-au-Prince and surrounding communes forced thousands of residents to flee their homes. Many families remain trapped without essential utilities, straining local host networks and humanitarian response teams.",
+      "regions": [
+        {
+          "name": "Port-au-Prince, Haiti",
+          "lat": 18.5944,
+          "lng": -72.3074,
+          "severity": "red",
+          "detail": "Escalating armed clashes displaced thousands of residents and trapped families without basic humanitarian services."
+        },
+        {
+          "name": "Carrefour, Haiti",
+          "lat": 18.5333,
+          "lng": -72.4167,
+          "severity": "red",
+          "detail": "Thousands of residents remained trapped inside homes with restricted access to safe water, food, and medical care."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
