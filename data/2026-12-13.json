@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-13",
+  "timestamp": 1797141786726,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Severe Global Regional Conflicts and Major Explosions Persist",
+      "summary": "Active interstate and regional wars continue to strain global security, compounded by a massive and devastating industrial explosives factory blast in Serbia that killed 11 and injured over 1,600. Meanwhile, political fallout and protests erupted in Tel Aviv over new government alignments, reflecting internal instability alongside ongoing geopolitical flashpoints.",
+      "regions": [
+        {
+          "name": "Baric, Serbia",
+          "lat": 44.6592,
+          "lng": 20.2522,
+          "severity": "red",
+          "detail": "A catastrophic explosion at an explosives factory killed 11 people and injured over 1,600, causing widespread destruction."
+        },
+        {
+          "name": "Tel Aviv, Israel",
+          "lat": 32.0853,
+          "lng": 34.7818,
+          "severity": "yellow",
+          "detail": "Right-wing protesters blocked the Ayalon Highway to demonstrate against the newly formed government under Gadi Eisenkot."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Ongoing interstate conflict continues to impact civilian centers and infrastructure amid high regional tension."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Directly manages military operations in Ukraine, contributing to the highest level of interstate conflict since 1945."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Coordinates international defense alignments and military support strategies regarding active global conflict zones."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Labor, Migration, and Rights Debates Intensify Ahead of Global Summits",
+      "summary": "High-level political rhetoric regarding globalism, labor protectionism, and marginalized populations has sparked intense debate over civil liberties and worker equity. Indigenous and minority communities continue advocacy efforts against structural barriers and funding vulnerabilities.",
+      "regions": [
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "U.S. leadership declared the end of traditional globalism, pushing policies prioritizing domestic labor over foreign workers ahead of the G20."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Advocacy groups raised concerns over funding uncertainties impacting Native American programs and legal protections."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "WMO Warns 2026 Climate Off the Charts as Record El Niño Peak Nears",
+      "summary": "The World Meteorological Organization released an alarming update showing record ocean heat and rising sea levels, driven by an intensifying El Niño projected to make 2027 virtually certain to be the hottest year on record. Meanwhile, international delegates at the UN Water Conference in Abu Dhabi addressed severe global water scarcity affecting billions.",
+      "regions": [
+        {
+          "name": "Abu Dhabi, United Arab Emirates",
+          "lat": 24.4539,
+          "lng": 54.3773,
+          "severity": "yellow",
+          "detail": "Delegates gathered for the UN Water Conference to confront worsening global water scarcity impacting nearly half of humanity."
+        },
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "red",
+          "detail": "The WMO published its grim state of the climate report highlighting record greenhouse gas accumulations and glacier retreat."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "Met Office analysis warned that global temperatures are set to soar to unprecedented highs due to sustained El Niño impacts."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Routine Public Health Advisories Issued for Holiday Season Gatherings",
+      "summary": "Public health agencies and medical professionals focused on seasonal guidance ahead of upcoming holiday gatherings, emphasizing routine wellness checks, safety evaluations for wellness clinics, and preventative healthcare measures.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "Health authorities issued standard precautionary guidelines for families preparing for winter holiday group gatherings."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Government Budget Impasses and High-Stakes Trade Pacts Dominate Markets",
+      "summary": "Political gridlock over national budgets forced structural political shifts in Europe, including the resignation of Belgium's prime minister following collapsed talks. Conversely, bilateral economic cooperation saw breakthroughs, such as a major trade pact sealed between India and Canada.",
+      "regions": [
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "red",
+          "detail": "Belgian Prime Minister Bart De Wever resigned after budget negotiations failed, plunging the government into caretaker status."
+        },
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "green",
+          "detail": "India and Canada successfully signed a landmark bilateral trade pact to slash tariffs and boost market access."
+        },
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -74.6919,
+          "severity": "green",
+          "detail": "Finalized major economic cooperation frameworks with international partners to expand critical technology and trade ties."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Political Gridlock and Contentious Government Transitions Challenge Stability",
+      "summary": "Institutional friction intensified as budget stalemates disrupted governance in Western Europe, and political opposition movements challenged executive leadership changes through intense street demonstrations in the Middle East.",
+      "regions": [
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "yellow",
+          "detail": "Coalition collapse over financial frameworks demonstrated fragility in legislative consensus-building."
+        },
+        {
+          "name": "Tel Aviv, Israel",
+          "lat": 32.0853,
+          "lng": 34.7818,
+          "severity": "yellow",
+          "detail": "Civil demonstrations challenged the legitimacy and formation of newly established executive leadership."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Severe Food Insecurity and Chronic Funding Shortfalls Threaten Millions",
+      "summary": "Humanitarian agencies reported a critical crisis in regions like South Sudan, where conflict and El Niño dry spells have left over 7.2 million people facing acute hunger and tens of thousands at risk of catastrophic starvation amid low response plan funding.",
+      "regions": [
+        {
+          "name": "Juba, South Sudan",
+          "lat": 4.8594,
+          "lng": 31.5713,
+          "severity": "red",
+          "detail": "New IPC data highlighted that over 7.2 million people face severe hunger and 80,000 face catastrophic conditions due to failed harvests."
+        },
+        {
+          "name": "Akobo, South Sudan",
+          "lat": 7.7833,
+          "lng": 33,
+          "severity": "red",
+          "detail": "Identified as a high-risk area facing extreme famine conditions with critically insufficient humanitarian aid access."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
