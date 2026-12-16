@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-16",
+  "timestamp": 1797400955205,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Russia-Ukraine prisoner swap advances as G20 leaders debate ongoing wars",
+      "summary": "High-level diplomatic maneuvering continues as U.S. envoys travel to Belarus to oversee a major prisoner exchange between Russia and Ukraine involving thousands of captives. Meanwhile, global leaders meeting at the G20 summit in Miami address the persistent economic and geopolitical fallout from ongoing conflicts in Ukraine and the Middle East.",
+      "regions": [
+        {
+          "name": "Minsk, Belarus",
+          "lat": 53.9,
+          "lng": 27.5667,
+          "severity": "yellow",
+          "detail": "U.S. envoys arrived to oversee a massive multi-thousand prisoner exchange between Russia and Ukraine."
+        },
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "G20 summit leaders debated international security and the severe global impacts of the Russia-Ukraine and Iran wars."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The capital coordinates ongoing national defense and processes the return of citizens under the large-scale swap."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "State officials managed the logistics of the coordinated prisoner exchange amid prolonged active hostilities."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Digital rights and political free speech tensions surface internationally",
+      "summary": "Cross-border political activism and digital expression faced severe pushback as authorities detained individuals over political demonstrations and flight protests. Debates over AI governance and surveillance also took center stage among international policymakers at global forums.",
+      "regions": [
+        {
+          "name": "Polk County, United States",
+          "lat": 27.8622,
+          "lng": -81.7965,
+          "severity": "yellow",
+          "detail": "A pilot was arrested following international political leafleting protests directed at government controls in Cuba."
+        },
+        {
+          "name": "Havana, Cuba",
+          "lat": 23.1136,
+          "lng": -82.3666,
+          "severity": "red",
+          "detail": "The government faced renewed overseas protests demanding expanded free elections and civil rights."
+        },
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "G20 leaders clashed over frameworks for AI governance, digital privacy, and technological oversight."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe climate policy friction follows COP31 breakdown and fossil fuel debate",
+      "summary": "The global climate landscape remains strained following the collapse of COP31 climate negotiations over fossil fuel phase-outs. World leaders at the G20 summit sparred over environmental priorities as economic pressures increasingly threaten green transition commitments.",
+      "regions": [
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "red",
+          "detail": "The site of the deeply polarized COP31 climate summit that recently collapsed over fossil fuel disagreements."
+        },
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "Brazilian President Lula warned G20 leaders that ignoring climate security risks escalating global economic instability."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health systems maintain standard operations with localized support",
+      "summary": "Global public health infrastructure remains relatively stable with no widespread pandemics or acute international health emergencies reported. Localized health initiatives and medical leadership recognitions continue to anchor regional care networks.",
+      "regions": [
+        {
+          "name": "Charleston, United States",
+          "lat": 38.3498,
+          "lng": -81.6326,
+          "severity": "green",
+          "detail": "Rural health networks received performance leadership awards to bolster community medical resources."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Energy price volatility and war-driven inflation strain global economy",
+      "summary": "Global economic discussions are dominated by persistent inflation and high energy costs driven by ongoing geopolitical conflicts. Leaders warn that reliance on fossil fuels amid active wars continues to expose markets to severe price shocks and affordability crises.",
+      "regions": [
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "G20 summit discussions highlighted how armed conflicts and oil dependence are driving up global living costs."
+        },
+        {
+          "name": "Brasilia, Brazil",
+          "lat": -15.8267,
+          "lng": -47.9218,
+          "severity": "yellow",
+          "detail": "The government reported substantial economic strain and budget costs tied to international energy price shocks."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Democratic norms tested by crackdowns on dissent and governance divides",
+      "summary": "Concerns over democratic integrity persist as authoritarian regimes suppress domestic opposition and civil liberties. Meanwhile, democratic nations grapple with internal polarization over economic affordability policies and institutional trust.",
+      "regions": [
+        {
+          "name": "Pyongyang, North Korea",
+          "lat": 39.0392,
+          "lng": 125.7625,
+          "severity": "red",
+          "detail": "State media prepared strict ideological directives ahead of the upcoming ruling party plenum."
+        },
+        {
+          "name": "Washington, United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Policymakers debated legislative priorities under heavy pressure from public demands over economic security."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Complex humanitarian emergencies persist across conflict and climate zones",
+      "summary": "Vulnerable populations continue to suffer from the compounding effects of protracted armed conflict, extreme weather, and severe poverty. International aid organizations are working to address urgent crises, particularly in regions facing severe structural displacement.",
+      "regions": [
+        {
+          "name": "Kinshasa, Democratic Republic of the Congo",
+          "lat": -4.4419,
+          "lng": 15.2663,
+          "severity": "red",
+          "detail": "Ongoing violence, poverty, and climate shocks continue to drive a complex humanitarian emergency."
+        },
+        {
+          "name": "Buckhannon, United States",
+          "lat": 38.9945,
+          "lng": -80.2322,
+          "severity": "yellow",
+          "detail": "Local organizations distributed emergency relief and support resources to families affected by recent floods."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
