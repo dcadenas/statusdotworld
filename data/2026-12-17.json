@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-17",
+  "timestamp": 1797487341980,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Prolonged conflicts and new escalations strain global peace",
+      "summary": "The global landscape remains heavily burdened by active 'forever wars' and ongoing localized hostilities, with international mediation efforts facing continuous roadblocks. Reports highlight expanding multi-party conflicts and supply route vulnerabilities affecting global security.",
+      "regions": [
+        {
+          "name": "Khartoum, Sudan",
+          "lat": 15.5007,
+          "lng": 32.5599,
+          "severity": "red",
+          "detail": "Fierce fighting and complex factional dynamics persist as Sudan tops international crisis lists entering another year of war."
+        },
+        {
+          "name": "Gaza City, Palestinian Territories",
+          "lat": 31.5017,
+          "lng": 34.4668,
+          "severity": "red",
+          "detail": "Ongoing military operations and severe infrastructure degradation continue to exact a heavy toll on civilians."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Critical infrastructure remains under strain amidst persistent cross-border strikes and logistics support initiatives."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Human rights mechanisms face mounting pressure and surveillance risks",
+      "summary": "Global authorities note a worrying trend in the suppression of civil liberties, rising digital surveillance, and shrinking spaces for activists and journalists. International bodies have renewed calls to safeguard foundational protections against growing authoritarian tendencies.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "yellow",
+          "detail": "UN human rights agencies issued strong warnings regarding global crackdowns on civil society and digital freedoms."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Advocacy groups highlighted growing concerns over data privacy regulations and automated surveillance deployment."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe weather shocks and lingering El Niño impacts challenge regions",
+      "summary": "Post-COP31 reflections underscore the persistent gap between climate finance commitments and practical execution, while intense weather patterns affect agricultural belts. Droughts and irregular rainfall continue to threaten food security across multiple continents.",
+      "regions": [
+        {
+          "name": "Port Moresby, Papua New Guinea",
+          "lat": -9.4438,
+          "lng": 147.1803,
+          "severity": "yellow",
+          "detail": "The government launched a joint sector drought response plan as El Niño conditions pushed millions toward urgent relief needs."
+        },
+        {
+          "name": "Damascus, Syria",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "severity": "yellow",
+          "detail": "Prolonged post-war environmental degradation and multi-year drought severely constrain agricultural recovery."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health systems maintain stability amid routine winter pressures",
+      "summary": "Global health networks report stable management of seasonal illnesses, though localized supply chain constraints for specialized therapies continue to require monitoring. International agencies focus on ongoing nutrition and stunting-prevention programs in vulnerable areas.",
+      "regions": [
+        {
+          "name": "Islamabad, Pakistan",
+          "lat": 33.6844,
+          "lng": 73.0479,
+          "severity": "green",
+          "detail": "Stunting-prevention initiatives like Nashonuma continue active community outreach and child health evaluations."
+        },
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization coordinated routine epidemiological tracking without declaring major new global health emergencies."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global economy balances tech-driven growth against trade and debt friction",
+      "summary": "While artificial intelligence investments and advanced manufacturing provide notable economic buffers, high public debt and trade barriers continue to stoke inflation. Disrupted trade routes and commodity price swings add volatility to food and energy markets.",
+      "regions": [
+        {
+          "name": "Washington, United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Policymakers adjusted industrial frameworks to manage uneven growth across tech infrastructure and housing sectors."
+        },
+        {
+          "name": "Istanbul, Turkey",
+          "lat": 41.0082,
+          "lng": 28.9784,
+          "severity": "yellow",
+          "detail": "Economic analysts reviewed the cumulative impact of Middle Eastern conflict and supply chain friction on global inflation."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Democratic institutions tested by polarization and electoral fallout",
+      "summary": "Democratic resilience faces headwinds globally from political polarization, institutional pressures, and challenges to electoral integrity. Analysts emphasize the urgent need to protect independent judiciaries and free press entities from political capture.",
+      "regions": [
+        {
+          "name": "Brussels, Belgium",
+          "lat": 50.8503,
+          "lng": 4.3517,
+          "severity": "yellow",
+          "detail": "European institutions debated regulatory strategies to counter foreign electoral interference and misinformation campaigns."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Funding shortfalls and severe weather compound global humanitarian needs",
+      "summary": "Humanitarian agencies report critical funding deficits heading into 2027 while responding to overlapping crises of conflict and climate extremes. Severe storms and structural collapses have further displaced vulnerable populations in active crisis zones.",
+      "regions": [
+        {
+          "name": "Gaza City, Palestinian Territories",
+          "lat": 31.5017,
+          "lng": 34.4668,
+          "severity": "red",
+          "detail": "Heavy winter rainfall triggered structural collapses and worsening displacement conditions for thousands of families."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "The International Rescue Committee released its annual Emergency Watchlist, warning of escalating vulnerability in protracted conflict zones."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
