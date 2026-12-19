@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-19",
+  "timestamp": 1797660153699,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Large-Scale Prisoner Exchange and Ongoing Strikes Shape War",
+      "summary": "Ukraine and Russia implemented a massive prisoner-of-war exchange, representing the largest swap of its kind in nearly five years of conflict. Meanwhile, regional tensions persisted with diplomatic maneuvering and intensified strikes in multiple zones.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Ukrainian officials coordinated the historic mass prisoner exchange with Russian authorities."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Russian leadership engaged in high-level prisoner swap logistics and international diplomatic alignment."
+        },
+        {
+          "name": "Minsk, Belarus",
+          "lat": 53.9,
+          "lng": 27.5667,
+          "severity": "yellow",
+          "detail": "International envoys observed aspects of the major regional prisoner exchange proceedings."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Bipartisan Push for Transparency and Investigations Intensifies",
+      "summary": "Legislative bodies and advocacy groups pushed hard for institutional transparency, highlighted by intense oversight hearings addressing corporate accountability, intelligence leakage, and high-profile investigative files.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Lawmakers engaged in fierce oversight hearings regarding government transparency and technology export controls."
+        },
+        {
+          "name": "New York, NY, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Community and legal responses continued following notable public safety incidents and hate-crime trials."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe Winter Weather and Geological Advisories Challenge Regions",
+      "summary": "Extreme cold fronts and frost warnings impacted mountainous territories, while seismic authorities issued high-level megaquake advisories following major tectonic activity.",
+      "regions": [
+        {
+          "name": "Hokkaido, Japan",
+          "lat": 43.0642,
+          "lng": 141.3469,
+          "severity": "red",
+          "detail": "Authorities issued urgent megaquake advisories following a powerful magnitude 7.2 earthquake off the coast."
+        },
+        {
+          "name": "Hanoi, Vietnam",
+          "lat": 21.0285,
+          "lng": 105.8542,
+          "severity": "yellow",
+          "detail": "Severe cold and frost warnings were issued for northern mountainous regions."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Mine Disaster Death Toll Rises Amid Recovery Operations",
+      "summary": "Public health and safety authorities focused heavily on rescue and recovery operations following recent industrial disasters, while governments pursued pharmaceutical cost-reduction agreements.",
+      "regions": [
+        {
+          "name": "Asansol, India",
+          "lat": 23.6832,
+          "lng": 86.9833,
+          "severity": "red",
+          "detail": "Recovery teams located additional victims inside the Chinakuri coal mine following a severe blast."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Critical Digital Infrastructure and Cyber Preparedness Warnings Issued",
+      "summary": "Governments and financial institutions warned citizens and businesses to prepare for potential digital disruptions and payment system vulnerabilities amid escalating global cyber threats.",
+      "regions": [
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "yellow",
+          "detail": "The federal government advised citizens to prepare emergency financial plans and small-bill cash reserves for potential digital infrastructure outages."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Institutional Reforms and Legislative Overrides Test Governance",
+      "summary": "Democratic norms experienced strain and structural challenges as legislatures enacted major overrides against executive vetoes and debated structural overhauls of historical parliamentary chambers.",
+      "regions": [
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "Political leaders proposed sweeping structural changes to abolish the upper chamber of Parliament."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Relief Efforts Mobilize for Severe Weather and Cold-Weather Displacements",
+      "summary": "Humanitarian organizations and local municipalities scrambled to establish comfort stations and provide emergency aid for populations affected by extreme seasonal drops and weather shocks.",
+      "regions": [
+        {
+          "name": "Buckhannon, WV, United States",
+          "lat": 38.9945,
+          "lng": -80.2322,
+          "severity": "yellow",
+          "detail": "Local communities actively sought spaces to host cold-weather comfort stations for vulnerable residents."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
