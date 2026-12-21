@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-21",
+  "timestamp": 1797832970942,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Fresh strikes severely disrupt transport across the strategic Crimean Bridge",
+      "summary": "Active hostilities continue to heavily impact regional infrastructure, with new Ukrainian strikes reported on the strategic Crimean Bridge connecting Russia to the occupied peninsula, completely halting transport. Meanwhile, diplomatic friction persists in the Middle East as international figures call for Israeli troop withdrawals from southern Lebanon.",
+      "regions": [
+        {
+          "name": "Kerch Strait, Ukraine",
+          "lat": 45.285,
+          "lng": 36.505,
+          "severity": "red",
+          "detail": "New strategic strikes completely halted transport across the Crimean Bridge."
+        },
+        {
+          "name": "Beirut, Lebanon",
+          "lat": 33.8886,
+          "lng": 35.4955,
+          "severity": "yellow",
+          "detail": "Political tensions and protests remain high amid ongoing calls for regional withdrawal."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Courts expand human rights commission scopes and handle child welfare laws",
+      "summary": "Legal frameworks regarding civil liberties saw notable adjustments as India's Supreme Court ruled that human rights commissions can investigate private violations under specific conditions. Concurrently, constitutional adjustments continue globally regarding juvenile welfare and public space religious displays.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "The Supreme Court expanded human rights commission jurisdiction to cover certain private party violations."
+        },
+        {
+          "name": "Taipei, Taiwan",
+          "lat": 25.033,
+          "lng": 121.5654,
+          "severity": "yellow",
+          "detail": "The Constitutional Court struck down restrictive provisions within juvenile welfare legislation."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Unseasonable winter warmth threatens vulnerable ice roads and regional transit",
+      "summary": "Unseasonably warm winter conditions are introducing acute vulnerabilities to northern transit networks, threatening critical winter ice roads relied upon by remote communities. Meanwhile, technical countdown hiccups temporarily paused major aerospace infrastructure tests in Texas.",
+      "regions": [
+        {
+          "name": "Winnipeg, Canada",
+          "lat": 49.8951,
+          "lng": -97.1384,
+          "severity": "yellow",
+          "detail": "Unusually warm weather patterns pose emerging risks to seasonal winter road stability."
+        },
+        {
+          "name": "Boca Chica, United States",
+          "lat": 25.996,
+          "lng": -97.155,
+          "severity": "green",
+          "detail": "Ground equipment leaks briefly halted a major rocket launch countdown sequence."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health systems maintain stable operations globally ahead of holidays",
+      "summary": "Global public health infrastructure remains stable with no widespread emergency outbreaks reported. Health authorities are primarily focused on routine seasonal care management and localized community support initiatives as the holiday break begins.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "International health monitoring reports standard seasonal baselines without major emergencies."
+        },
+        {
+          "name": "Regina, Canada",
+          "lat": 50.4452,
+          "lng": -104.6189,
+          "severity": "green",
+          "detail": "Local community initiatives and mental health programs continue active holiday season operations."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Asian markets rally following Wall Street gains amid cross-border trade friction",
+      "summary": "Asian financial markets advanced following a strong three-day rally on Wall Street, though tech and semiconductor stocks experienced volatility following high-level cross-border trade remarks. Concurrently, public institutions and labor unions navigate pressures regarding institutional restructuring and cyber defense readiness.",
+      "regions": [
+        {
+          "name": "Tokyo, Japan",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "severity": "yellow",
+          "detail": "Equities surged driven by defense and tech sector momentum, though chipmakers faced international policy headwinds."
+        },
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "yellow",
+          "detail": "Markets reacted to regional trade dynamics while labor groups opposed local public institution relocations."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Intensifying political polarization and legislative stalemates spark protests",
+      "summary": "Democratic institutions face mounting stress tests as student groups and civic bodies organize mass rallies over high-stakes judicial and legislative friction. Bipartisan legislative breakdowns in major capitals further strain procedural oversight norms.",
+      "regions": [
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "yellow",
+          "detail": "University student councils organized large-scale opposition rallies regarding high-court judicial disputes."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Legislative delays and lapsed year-end consensus bills strain traditional bipartisan oversight mechanisms."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Urban fires displace families and cyber threat advisories prompt vigilance",
+      "summary": "Humanitarian efforts are focused on assisting populations affected by sudden structural disasters, including major multi-alarm urban residential fires leaving dozens homeless. Meanwhile, government agencies are issuing proactive cybersecurity warnings and protections to safeguard public financial services.",
+      "regions": [
+        {
+          "name": "Montreal, Canada",
+          "lat": 45.5017,
+          "lng": -73.5673,
+          "severity": "yellow",
+          "detail": "A severe five-alarm apartment fire displaced numerous residents at the start of the winter holiday period."
+        },
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "yellow",
+          "detail": "Federal agencies increased institutional coordination and public assurances following coordinated cyber threat warnings."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
