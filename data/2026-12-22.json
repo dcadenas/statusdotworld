@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22",
+  "timestamp": 1797919358896,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Strait of Hormuz closure and ongoing state-based conflicts strain security",
+      "summary": "Geoeconomic confrontation and state-based armed conflicts continue to heavily impact global stability, underlined by regional disruptions such as the effective closure of the Strait of Hormuz. Meanwhile, prolonged conflicts like the war in Sudan face severe hurdles as outside arms routes and diplomatic gridlocks hinder peace efforts.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Iranian actions and regional tensions maintain severe pressure regarding maritime security in the Persian Gulf."
+        },
+        {
+          "name": "Khartoum, Sudan",
+          "lat": 15.5007,
+          "lng": 32.5599,
+          "severity": "red",
+          "detail": "The protracted civil war nears its fourth year amidst ongoing scrutiny over foreign arms supply routes."
+        },
+        {
+          "name": "Algiers, Algeria",
+          "lat": 36.7538,
+          "lng": 3.0588,
+          "severity": "yellow",
+          "detail": "The country faces heightened diplomatic scrutiny regarding alleged cross-border arms routes into neighboring conflict zones."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Civic freedoms under pressure as governments restrict protests and rights",
+      "summary": "The erosion of human rights and civic freedoms remains a prominent global concern as administrative and legal restrictions target foreign participants in anti-government demonstrations. Civil society organizations continue to highlight shrinking spaces for marginalized voices and indigenous observers.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "New Home Ministry guidelines bar foreign nationals and OCI cardholders from participating in domestic anti-government protests."
+        },
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "yellow",
+          "detail": "Indigenous and human rights groups voiced concerns over being sidelined during major international summit negotiations."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "COP31 climate talks collapse in overtime gridlock amid record global heat",
+      "summary": "The COP31 climate summit in Antalya concluded without an overarching agreement following extended deadlock over fossil fuel transition language and climate finance targets. Scientific assessments confirm 2026 as one of the hottest years on record, exacerbated by a strengthening super El Niño.",
+      "regions": [
+        {
+          "name": "Antalya, Turkey",
+          "lat": 36.8969,
+          "lng": 30.7133,
+          "severity": "red",
+          "detail": " UN climate negotiations collapsed after extending 50 hours into overtime without a final consensus text."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "red",
+          "detail": "The ongoing U.S. absence from international climate frameworks continues to impact global emissions pacts."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Healthcare systems strain under chronic disease burdens and policy shifts",
+      "summary": "Public health frameworks face significant pressures from systemic conditions like Alzheimer's disease alongside regional administrative policy changes impacting healthcare access. Authorities grapple with institutional adjustments and growing caregiving deficits globally.",
+      "regions": [
+        {
+          "name": "Portland, United States",
+          "lat": 45.5152,
+          "lng": -122.6784,
+          "severity": "yellow",
+          "detail": "Public health advocates highlighted the mounting societal and economic pressures driven by rising Alzheimer's disease burdens."
+        },
+        {
+          "name": "Sacramento, United States",
+          "lat": 38.5816,
+          "lng": -121.4944,
+          "severity": "yellow",
+          "detail": "Upcoming transitions in state health coverage policies prompt urgent adjustments for millions of vulnerable residents."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global economy navigates trade friction and energy security shocks",
+      "summary": "Global economic stability remains challenged by geoeconomic fragmentation, regulatory shifts, and supply chain disruptions linked to energy route bottlenecks. Leaders continue to negotiate economic cooperation frameworks to counteract high capital costs and market volatility.",
+      "regions": [
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "G20 engagements focused heavily on regulatory modernization and counteracting ongoing international supply shocks."
+        },
+        {
+          "name": "Davos, Switzerland",
+          "lat": 46.8032,
+          "lng": 9.8332,
+          "severity": "yellow",
+          "detail": "Economic forums evaluated the prolonged fallout of trade weaponization and fractured global supply corridors."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Societal polarization and information deterioration test democracies",
+      "summary": "Democratic institutions globally face headwinds driven by political polarization, concentrated executive power, and challenges within the digital information ecosystem. Civil society reports emphasize a growing willingness by states to utilize restrictive legal measures against political dissent.",
+      "regions": [
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "International watchdogs noted rising domestic friction and civic polarization affecting democratic norms."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Humanitarian operations strained by severe funding gaps and conflict",
+      "summary": "Humanitarian relief efforts remain overextended due to the compounding impacts of extreme climate shocks, prolonged conflicts, and administrative hurdles within international civil service structures. Aid organizations face severe resource deficits while trying to assist vulnerable populations worldwide.",
+      "regions": [
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "The UN leadership transition coincides with structural debates over compensating international civil servants effectively."
+        },
+        {
+          "name": "N'Djamena, Chad",
+          "lat": 12.1348,
+          "lng": 15.0557,
+          "severity": "red",
+          "detail": "Regional organizations struggle to maintain basic adaptation and humanitarian support amidst acute climate and conflict pressures."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
