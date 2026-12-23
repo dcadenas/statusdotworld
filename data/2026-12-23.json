@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-23",
+  "timestamp": 1798005745922,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Airstrikes and missile attacks escalate across multiple global fronts",
+      "summary": "Active hostilities saw significant escalation on December 23, 2026, highlighted by Pakistani airstrikes in Paktika province resulting in civilian casualties and intense Russian ballistic missile attacks hitting infrastructure in Kyiv. Concurrently, localized Middle Eastern clashes and regional retaliatory strikes continued to drive high casualties.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Russian forces attacked the capital with ballistic missiles, striking residential and critical infrastructure."
+        },
+        {
+          "name": "Barmal, Afghanistan",
+          "lat": 32.5539,
+          "lng": 69.1953,
+          "severity": "red",
+          "detail": "Pakistani airstrikes targeted civilian homes in Paktika province, killing at least 12 people."
+        },
+        {
+          "name": "Gaza City, Palestine",
+          "lat": 31.5014,
+          "lng": 34.4668,
+          "severity": "red",
+          "detail": "Ongoing aerial bombardments and drone missile strikes resulted in additional Palestinian casualties."
+        },
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "An explosion in the Bani Al Harith district killed and wounded dozens of individuals amid cross-factions fighting."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Directly commands and oversees the ongoing heavy military campaigns and ballistic missile salvos targeting Ukraine."
+        },
+        {
+          "name": "Islamabad, Pakistan",
+          "lat": 33.6844,
+          "lng": 73.0479,
+          "severity": "red",
+          "detail": "Military and government authorities directed cross-border counter-insurgency operations into neighboring regions."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Political violence and crackdowns affect civil liberties globally",
+      "summary": " Civil rights and institutional freedoms faced notable strain as political unrest and crackdowns unfolded. Clashes between rival political factions in South Asia disrupted civic participation, while ongoing judicial and police measures restricted public demonstrations.",
+      "regions": [
+        {
+          "name": "Gopalganj, Bangladesh",
+          "lat": 23.0073,
+          "lng": 89.8243,
+          "severity": "yellow",
+          "detail": "Clashes between rival political party supporters resulted in multiple deaths and widespread injuries."
+        },
+        {
+          "name": "Manikganj, Bangladesh",
+          "lat": 23.8617,
+          "lng": 90.0003,
+          "severity": "yellow",
+          "detail": "Protesters hurled petrol bombs at official residences amid escalating political tensions."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe cross-country winter storm brings blizzard and tornado threats",
+      "summary": "A powerful winter weather system swept across the United States, threatening holiday travel with blizzard conditions in the Midwest and severe tornado watches spanning the South. Millions of residents faced active weather hazards as the massive storm system evolved.",
+      "regions": [
+        {
+          "name": "New Orleans, United States",
+          "lat": 29.9511,
+          "lng": -90.0715,
+          "severity": "yellow",
+          "detail": "Placed under active tornado watches as severe thunderstorms swept through the Gulf Coast region."
+        },
+        {
+          "name": "Baton Rouge, United States",
+          "lat": 30.4515,
+          "lng": -91.1871,
+          "severity": "yellow",
+          "detail": "Hit by severe weather alerts and potential destructive wind gusts as part of a major cross-country system."
+        },
+        {
+          "name": "Salt Lake City, United States",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "severity": "yellow",
+          "detail": "Experienced heavy snowfall impacting local transport infrastructure and airport tarmac operations."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health systems remain stable with routine seasonal monitoring",
+      "summary": "Global health networks reported no major new pandemic outbreaks or widespread emergency declarations on December 23, 2026. Health authorities focused primarily on standard seasonal care, chronic illness management, and localized medical administration.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization coordinated standard global health tracking without acute emergency alerts."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "green",
+      "headline": "Asian and Western financial markets show mixed holiday-period trends",
+      "summary": "Global stock markets experienced mixed movement as regional exchanges reacted to previous tech sector shifts. Financial systems operated under normal year-end conditions without systemic banking or currency crashes.",
+      "regions": [
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "green",
+          "detail": "Currency and stock traders monitored mixed regional equity performances near the end of the trading year."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "green",
+          "detail": "Wall Street equities stabilized following preceding sessions marked by semiconductor stock fluctuations."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "green",
+      "headline": "Democratic institutions maintain status quo amid routine governance",
+      "summary": "Institutions globally operated under established legal and administrative frameworks on this date. No major sudden coups, unconstitutional overhauls, or sweeping democratic rollbacks were registered globally.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "green",
+          "detail": "Federal administrative processes and legislative routines continued according to standard constitutional protocols."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Relief efforts strained by ongoing conflicts and severe weather",
+      "summary": "Humanitarian agencies faced mounting challenges providing assistance to populations displaced by active combat zones and extreme weather events. Relief operations worked to address urgent needs amidst transportation bottlenecks during the holiday season.",
+      "regions": [
+        {
+          "name": "Paktika, Afghanistan",
+          "lat": 32.85,
+          "lng": 68.85,
+          "severity": "yellow",
+          "detail": "Local communities required urgent humanitarian support following sudden cross-border airstrikes."
+        },
+        {
+          "name": "Gaza Strip, Palestine",
+          "lat": 31.3547,
+          "lng": 34.3088,
+          "severity": "yellow",
+          "detail": "Severe shortages and ongoing military operations continued to heavily constrain humanitarian aid delivery."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
