@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-24",
+  "timestamp": 1798092144434,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Border clashes persist between Afghanistan and Pakistan alongside Ukraine fighting",
+      "summary": "Active hostilities continue as Afghanistan's Taliban government carried out retaliatory overnight strikes targeting a Pakistani intelligence facility following prior cross-border attacks. Meanwhile, heavy fighting and missile exchanges persist in Eastern Europe despite temporary holiday ceasefire declarations.",
+      "regions": [
+        {
+          "name": "Paktika Province, Afghanistan",
+          "lat": 32.8333,
+          "lng": 68.8333,
+          "severity": "red",
+          "detail": "Cross-border exchanges and retaliatory strikes occurred between Afghan and Pakistani forces."
+        },
+        {
+          "name": "North-West Frontier, Pakistan",
+          "lat": 34,
+          "lng": 71.5,
+          "severity": "red",
+          "detail": "Targeted by overnight retaliatory actions from Afghan authorities amid escalating border tensions."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Endured heavy missile strikes and combat operations ahead of announced holiday pauses."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Defense ministry announced limited tactical ceasefire windows amidst ongoing high-intensity conflict."
+        },
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Struck by regional airstrikes resulting in civilian casualties and localized destruction."
+        },
+        {
+          "name": "Riyadh, Saudi Arabia",
+          "lat": 24.7136,
+          "lng": 46.6753,
+          "severity": "yellow",
+          "detail": "Command center for military operations and coalition airstrikes targeting positions in Yemen."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Hong Kong court grants appeal permissions to convicted pro-democracy activists",
+      "summary": "Notable developments in legal human rights emerged as Hong Kong's Court of Final Appeal permitted several pro-democracy figures to challenge prior subversion convictions. Globally, surveillance regulations and tech compliance frameworks continue to draw intense scrutiny from privacy advocates.",
+      "regions": [
+        {
+          "name": "Hong Kong, China",
+          "lat": 22.3193,
+          "lng": 114.1694,
+          "severity": "yellow",
+          "detail": "The Court of Final Appeal granted jailed pro-democracy activists permission to challenge their convictions."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Federal policy updates and trade restrictions on advanced microchips sparked ongoing civil liberties debates."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe winter storms and deadly mudslides impact global regions",
+      "summary": "Extreme weather systems are causing major disruptions worldwide, highlighted by a massive winter storm system bringing blizzard conditions and heavy rains across North America. In South America, the death toll from a devastating mudslide in southern Peru continued to rise.",
+      "regions": [
+        {
+          "name": "Puno, Peru",
+          "lat": -15.8402,
+          "lng": -70.0219,
+          "severity": "red",
+          "detail": "Death toll from a catastrophic highway mudslide climbed significantly following days of heavy rains."
+        },
+        {
+          "name": "Laredo, Texas, United States",
+          "lat": 27.5036,
+          "lng": -99.5076,
+          "severity": "red",
+          "detail": "A deadly structural collapse occurred north of the city amidst severe regional storm conditions."
+        },
+        {
+          "name": "Chicago, Illinois, United States",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "severity": "red",
+          "detail": "Impacted by massive holiday storm systems delivering hazardous blizzard conditions and travel disruptions."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "HHS finalizes compounding peptide rules while health monitoring continues",
+      "summary": "Public health regulatory frameworks saw major adjustments as the U.S. Department of Health and Human Services finalized enforcement discretion policies regarding pharmacy compounding. Meanwhile, healthcare facilities and routine monitoring systems maintain standard holiday watch protocols globally.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "HHS finalized strict new guidelines and reporting guardrails for 503A pharmacy peptide compounders."
+        },
+        {
+          "name": "Mong Kok, Hong Kong",
+          "lat": 22.3193,
+          "lng": 114.1694,
+          "severity": "green",
+          "detail": "Local emergency services responded to sudden medical incidents within residential flats."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Asian markets rise following the extension of the US-China trade truce",
+      "summary": "Global economic sentiment received a boost as the United States and China formally agreed to extend their ongoing trade truce for an additional six months. Stock indexes across Asian and Western markets responded positively to the reduction in immediate tariff escalation risks.",
+      "regions": [
+        {
+          "name": "Tokyo, Japan",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "severity": "green",
+          "detail": "Nikkei index advanced following positive international trade developments and US market rallies."
+        },
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "Ministry of Commerce confirmed the six-month extension of the bilateral trade truce with Washington."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Administration officials finalized trade truce terms and signed agricultural support packages."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Institutional checks and legal challenges test governance norms",
+      "summary": "Democratic institutions faced scrutiny as courts and administrative bodies navigated contentious political disputes and executive actions. Debates over legislative oversight and election integrity persist across multiple major democracies.",
+      "regions": [
+        {
+          "name": "Hong Kong, China",
+          "lat": 22.3193,
+          "lng": 114.1694,
+          "severity": "yellow",
+          "detail": "Judicial review processes continue to handle high-stakes political subversion cases involving opposition figures."
+        },
+        {
+          "name": "Atlanta, Georgia, United States",
+          "lat": 33.749,
+          "lng": -84.388,
+          "severity": "yellow",
+          "detail": "Local legislative and municipal elections faced intense legal challenges and administrative reviews."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Extreme weather and conflict zones strain global humanitarian aid efforts",
+      "summary": "Humanitarian operations are heavily strained by a combination of severe weather crises and active conflict displacement. Relief organizations are working overtime to assist populations affected by massive winter storms in North America and mudslides in South America.",
+      "regions": [
+        {
+          "name": "Puno, Peru",
+          "lat": -15.8402,
+          "lng": -70.0219,
+          "severity": "red",
+          "detail": "Emergency rescue and aid teams deployed to assist victims and displaced families following fatal mudslides."
+        },
+        {
+          "name": "Paktika Province, Afghanistan",
+          "lat": 32.8333,
+          "lng": 68.8333,
+          "severity": "red",
+          "detail": "Local communities require urgent humanitarian response following cross-border shelling and infrastructure destruction."
+        },
+        {
+          "name": "Laredo, Texas, United States",
+          "lat": 27.5036,
+          "lng": -99.5076,
+          "severity": "red",
+          "detail": "Emergency responders and local relief groups mobilized following structural collapses and severe storm trauma."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
