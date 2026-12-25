@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-25",
+  "timestamp": 1798178551252,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Christmas truce holds partially amid active Middle East and Ukraine wars",
+      "summary": "A 48-hour U.S.-brokered Christmas ceasefire between Russia and Ukraine mostly held on December 25, though minor violations and mutual accusations persisted following a heavy pre-truce barrage. Meanwhile, severe hostilities continued in the Middle East as President Trump claimed U.S. control over Iranian oil infrastructure and the Strait of Hormuz amid escalating drone clashes.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "yellow",
+          "detail": "Residents experienced relative calm under the holiday ceasefire, though severe infrastructure damage from pre-truce strikes left parts of the city without power and heating."
+        },
+        {
+          "name": "Kursk, Russia",
+          "lat": 51.7373,
+          "lng": 36.1874,
+          "severity": "red",
+          "detail": "Russia unveiled a monument honoring North Korean troop participation in combat operations along the active regional front lines."
+        },
+        {
+          "name": "Strait of Hormuz, Iran",
+          "lat": 26.5667,
+          "lng": 56.25,
+          "severity": "red",
+          "detail": "U.S. forces maintained an active naval blockade while Iranian air defenses engaged and reportedly brought down military drones in escalating regional clashes."
+        },
+        {
+          "name": "Beirut, Lebanon",
+          "lat": 33.8938,
+          "lng": 35.5018,
+          "severity": "yellow",
+          "detail": "Hezbollah temporarily suspended its anti-government protest campaign over the holiday following intense civil unrest and sectarian friction."
+        },
+        {
+          "name": "Taiz, Yemen",
+          "lat": 13.5789,
+          "lng": 44.0219,
+          "severity": "red",
+          "detail": "Houthi forces advanced and captured strategic high ground overlooking the contested city."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Dutch court halts Meta AI glasses sales over privacy concerns",
+      "summary": "A Dutch court issued an immediate suspension on the sales of Meta's AI glasses on December 25, citing extreme risks of unauthorized surveillance and privacy violations. Concurrently, regulatory pressures mounted globally as governments introduced tighter compliance frameworks for smart technology and online safety.",
+      "regions": [
+        {
+          "name": "Amsterdam, Netherlands",
+          "lat": 52.3676,
+          "lng": 4.9041,
+          "severity": "yellow",
+          "detail": "A district court banned the commercial sale of Meta AI glasses, establishing a landmark precedent for consumer privacy enforcement against wearable tech."
+        },
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "green",
+          "detail": "The government released a comprehensive public consultation document targeting online safety and digital rights compliance."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe winter storms and heavy snowfall impact North America and Asia",
+      "summary": "Severe winter weather caused widespread travel disruptions and flooding on December 25, driven by torrential storms lashing California and heavy seasonal snow warnings across parts of East Asia. The extreme meteorological events prompted localized emergency responses and cold-wave alerts.",
+      "regions": [
+        {
+          "name": "Sacramento, United States",
+          "lat": 38.5816,
+          "lng": -121.4944,
+          "severity": "red",
+          "detail": "Heavy atmospheric river storms brought severe flooding, mudslides, and mandatory evacuations across California communities."
+        },
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "yellow",
+          "detail": "Temperatures plunged dramatically alongside heavy coastal snow advisories marking the strongest cold wave of the season."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Global health systems maintain routine holiday operations",
+      "summary": "Public health sectors worldwide reported stable baseline operations on December 25, with no major international epidemic outbreaks or novel pathogen emergencies declared. Regional health authorities focused primarily on managing seasonal winter respiratory illnesses and maintaining emergency staffing.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization maintained routine global epidemiological surveillance without issuing new emergency alerts."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Trade truces extended and fuel costs weigh on global markets",
+      "summary": "Economic developments on December 25 featured the U.S. extension of trade truces with China alongside high seasonal energy prices straining household expenditures across Europe. Governments also navigated domestic legislative packages involving agricultural funding and microchip export controls.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The administration signed major agricultural legislation while managing ongoing legislative debates regarding semiconductor export restrictions."
+        },
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "Financial regulators introduced selective foreign exchange rule modifications while monitoring global trade adjustments."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Political polarization deepens amid institutional and judicial disputes",
+      "summary": "Democratic institutions faced intense pressure on December 25 as legislative stalemates and judicial showdowns played out globally. In South Korea, ongoing youth-led assemblies demanded political accountability following recent constitutional crises, while Western leaders addressed shifting geopolitical alliances.",
+      "regions": [
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "yellow",
+          "detail": "Student general assemblies continued weekend rallies demanding political reform following severe ruling-opposition impeachment standoffs."
+        },
+        {
+          "name": "Vatican City",
+          "lat": 41.9029,
+          "lng": 12.4534,
+          "severity": "green",
+          "detail": "In his Christmas address, Pope Leo voiced concern over escalating international tensions and the fraying state of global diplomacy."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Severe humanitarian strains persist in conflict zones over the holidays",
+      "summary": "Humanitarian conditions remained critical on December 25 for displaced populations in active conflict zones such as Gaza and Ukraine. Extreme winter weather, fuel shortages, and damaged civilian infrastructure severely complicated relief efforts and threatened vulnerable groups.",
+      "regions": [
+        {
+          "name": "Gaza City, Palestine",
+          "lat": 31.5017,
+          "lng": 34.4668,
+          "severity": "red",
+          "detail": "Freezing winter floods and critical fuel shortages at medical facilities severely imperiled hundreds of thousands of displaced residents."
+        },
+        {
+          "name": "Zaporizhzhia, Ukraine",
+          "lat": 47.8388,
+          "lng": 35.1396,
+          "severity": "yellow",
+          "detail": "Humanitarian agencies worked under fragile truce conditions to deliver emergency aid to families enduring power and heating outages."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
