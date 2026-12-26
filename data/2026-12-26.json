@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-26",
+  "timestamp": 1798264940805,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Russia-Ukraine Ceasefire Collapses Amid Renewed Strikes",
+      "summary": "The brief holiday ceasefire between Russia and Ukraine has collapsed, marked by heavy missile bombardments and renewed fighting as year-end peace talks loom. Meanwhile, geopolitical tensions expanded as the US positioned naval assets near Cuba and regional friction intensified.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The city faced heavy ballistic missile strikes as the holiday ceasefire broke down."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Russian military leadership directed renewed offensives following the termination of the temporary truce."
+        },
+        {
+          "name": "Guantanamo Bay, Cuba",
+          "lat": 19.9075,
+          "lng": -75.1541,
+          "severity": "yellow",
+          "detail": "US naval assets and exercises near the coast heightened regional tensions."
+        },
+        {
+          "name": "Abuja, Nigeria",
+          "lat": 9.0765,
+          "lng": 7.3986,
+          "severity": "yellow",
+          "detail": "The Pentagon announced targeted airstrikes against ISIS positions in the country."
+        },
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": "Iran retaliatorily designated the Australian Navy as a terrorist organization."
+        },
+        {
+          "name": "Canberra, Australia",
+          "lat": -35.2809,
+          "lng": 149.13,
+          "severity": "yellow",
+          "detail": "The government faced diplomatic fallout following reciprocal terror designations."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Surveillance and Free Speech Pressures Intensify Globally",
+      "summary": "Civil liberties face growing pressure as governments grapple with strict public assembly limits and heightened digital surveillance oversight. Debates around artificial intelligence accountability and safety measures continue to challenge privacy advocates worldwide.",
+      "regions": [
+        {
+          "name": "Paris, France",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "severity": "yellow",
+          "detail": "Strict security measures and bans stifled ongoing nationwide demonstrations."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Lawmakers debated sweeping AI chip export restrictions and digital oversight legislation."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe Winter Storms and Deep Freezes Disrupt Holiday Travel",
+      "summary": "A massive, powerful winter storm system swept across multiple regions, bringing whiteout conditions, heavy snow, and sub-zero temperatures. Millions faced severe travel disruptions, flight cancellations, and emergency cold-wave warnings.",
+      "regions": [
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "red",
+          "detail": "Dangerous winter storm systems triggered widespread flight delays and hazardous travel."
+        },
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "red",
+          "detail": "Nationwide cold-wave warnings were issued as wind chills plummeted to minus 18 degrees Celsius."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public Health Systems Stable Amid Winter Respiratory Monitoring",
+      "summary": "Global public health networks remain generally stable, with standard seasonal monitoring for winter illnesses and localized emergency responses. No widespread novel health emergencies or pandemic threats were reported on this date.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization monitored seasonal health trends without declaring new emergencies."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global Markets Navigate Supply Chain and Technology Controls",
+      "summary": "Economic developments are dominated by legislative battles over agricultural funding bills and stringent high-tech export controls. Central banks and markets evaluate the long-term impact of semiconductor trade restrictions on global tech growth.",
+      "regions": [
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "Markets reacted to ongoing international restrictions targeting advanced AI computer chips."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The signing of multi-billion dollar farm and trade packages spurred economic debates."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Political Polarization and Institutional Clashes Challenge Governance",
+      "summary": "Democratic institutions in several nations experience strain due to bitter electoral polarization, street protests against leadership, and public disputes over corruption. Debates over transparency and executive power continue to test legislative checks and balances.",
+      "regions": [
+        {
+          "name": "Jerusalem, Israel",
+          "lat": 31.7683,
+          "lng": 35.2137,
+          "severity": "yellow",
+          "detail": "Political campaigns and street protests highlighted deep divisions within the government."
+        },
+        {
+          "name": "Dhaka, Bangladesh",
+          "lat": 23.8103,
+          "lng": 90.4125,
+          "severity": "yellow",
+          "detail": "Preparations for high-stakes political returns and civil adjustments dominated the political landscape."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Humanitarian Relief Mobilized for Winter Storm and Conflict Victims",
+      "summary": "Humanitarian agencies are actively responding to populations displaced or affected by severe weather emergencies and ongoing conflict zones. Relief efforts focus on providing shelter, food, and emergency medical aid amidst freezing conditions.",
+      "regions": [
+        {
+          "name": "Laredo, United States",
+          "lat": 27.5306,
+          "lng": -99.4803,
+          "severity": "yellow",
+          "detail": "Emergency responders and relief crews handled structural collapse emergencies following severe weather."
+        },
+        {
+          "name": "Damascus, Syria",
+          "lat": 33.5138,
+          "lng": 36.2765,
+          "severity": "yellow",
+          "detail": "International and local organizations continued missions to revive local infrastructure and assist vulnerable communities."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
