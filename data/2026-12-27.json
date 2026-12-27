@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-27",
+  "timestamp": 1798351336427,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Intense escalation in Ukraine and heavy military casualties in Chad",
+      "summary": "Global conflicts saw severe escalations as Russia launched heavy missile barrages targeting Kyiv and other regions ahead of anticipated diplomatic meetings. Meanwhile, in the Lake Chad basin, a major Boko Haram assault on a military patrol resulted in the deaths of 56 Chadian soldiers and wounded 145 others.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The capital faced intense missile strikes amid a massive wave of aerial attacks launched by Russian forces."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "State leadership directed heavy military strikes against Ukrainian infrastructure as diplomatic tensions peaked."
+        },
+        {
+          "name": "N'Djamena, Chad",
+          "lat": 12.1348,
+          "lng": 15.0557,
+          "severity": "red",
+          "detail": "The national army reported 56 soldiers killed following a devastating Boko Haram militant attack in the Lake Chad region."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Concerns over federal public land-use shifts impacting indigenous sites",
+      "summary": "Human rights and conservation advocates raised ongoing alarms regarding administrative shifts on public lands and national monuments. Changes threaten culturally sensitive indigenous landscapes and restrict broad public consultation processes.",
+      "regions": [
+        {
+          "name": "Salt Lake City, United States",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "severity": "yellow",
+          "detail": "Advocates protested federal proposals to downsize and alter resource management plans surrounding protected national monuments."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Winter storms cause widespread travel disruptions across North America",
+      "summary": "Severe winter weather systems swept across portions of North America, bringing heavy snowfall and freezing conditions. The holiday period experienced major travel disruptions and hazardous transit conditions.",
+      "regions": [
+        {
+          "name": "Denver, United States",
+          "lat": 39.7392,
+          "lng": -104.9903,
+          "severity": "yellow",
+          "detail": "Heavy winter storms heavily impacted transport infrastructure and holiday travel logistics."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health networks remain stable globally with routine monitoring",
+      "summary": "No extraordinary global health emergencies or acute pandemic outbreaks were reported. National health agencies continued routine seasonal management and surveillance operations.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization maintained standard epidemiological monitoring routines without new global health alerts."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Sanctions-hit economies look to alternative revenue and trade adjustments",
+      "summary": "Global economic indicators reflect continued friction points as isolated nations seek new income streams through tourism infrastructure developments. Meanwhile, major economies navigate ongoing trade policy tweaks and resource supply strategies.",
+      "regions": [
+        {
+          "name": "Pyongyang, North Korea",
+          "lat": 39.0392,
+          "lng": 125.7625,
+          "severity": "yellow",
+          "detail": "State media inaugurated a new ski resort project aimed at drawing foreign revenue to bolster a sanctions-constrained economy."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Political polarization persists as nations prepare for electoral shifts",
+      "summary": "Democratic institutions faced heightened rhetorical pressure and legislative transitions. Political parties and legislative bodies prepared for sweeping upcoming shifts in leadership and congressional control.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The 119th Congress officially wrapped up its legislative term amidst sharp partisan debates over economic policy and public land usage."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Displaced communities face hardship amid lingering regional conflicts",
+      "summary": "Humanitarian conditions remained challenging for displaced populations across conflict-affected zones. Efforts to return to long-abandoned areas faced severe security and infrastructural hurdles.",
+      "regions": [
+        {
+          "name": "Al-Awja, Iraq",
+          "lat": 34.5333,
+          "lng": 43.6833,
+          "severity": "yellow",
+          "detail": "Displaced residents attempted to inspect long-deserted homes after years of sectarian displacement and restricted access."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
