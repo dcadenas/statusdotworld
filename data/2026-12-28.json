@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-28",
+  "timestamp": 1798437769697,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "yellow",
+      "headline": "Tensions spike as Iran designates Australian navy; Bangladesh faces border standoff",
+      "summary": "Geopolitical friction heightened as Iran designated the Royal Australian Navy as a terrorist organization amid an ongoing diplomatic tit-for-tat over the IRGC. Simultaneously, Bangladesh faced high political volatility as supporters gathered near the border ahead of an anticipated return by ousted former Prime Minister Sheikh Hasina.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "yellow",
+          "detail": "Iran officially designated the Royal Australian Navy as a terrorist organization in a retaliatory diplomatic move."
+        },
+        {
+          "name": "Canberra, Australia",
+          "lat": -35.2809,
+          "lng": 149.13,
+          "severity": "yellow",
+          "detail": "Australian government officials responded to secure national defense personnel and denounce Iran's naval designation."
+        },
+        {
+          "name": "Petrapole, India",
+          "lat": 23.0409,
+          "lng": 88.8833,
+          "severity": "yellow",
+          "detail": "Supporters and Awami League leaders gathered at the border land port ahead of a planned crossing into Bangladesh."
+        },
+        {
+          "name": "Dhaka, Bangladesh",
+          "lat": 23.8103,
+          "lng": 90.4125,
+          "severity": "yellow",
+          "detail": "Security forces maintained high alert amid heightened political tension surrounding the potential return of former leadership."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Singapore charges cloud firm over AI chip routing; US court blocks border wall",
+      "summary": "Digital rights and tech compliance intersect as Singapore authorities charged Megaspeed International over fraudulent server transfers involving advanced AI hardware amid broader international scrutiny. Meanwhile, in the United States, a federal appeals court issued a temporary injunction restricting border wall construction on Indigenous tribal lands.",
+      "regions": [
+        {
+          "name": "Singapore, Singapore",
+          "lat": 1.3521,
+          "lng": 103.8198,
+          "severity": "yellow",
+          "detail": "Megaspeed International was criminally charged in connection with fraudulent transfers of high-value servers carrying AI chips."
+        },
+        {
+          "name": "Tohono O'odham Nation, United States",
+          "lat": 31.9,
+          "lng": -111.9,
+          "severity": "yellow",
+          "detail": "A federal appeals court temporarily restricted federal occupation and construction of border walls on tribal territory."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Catastrophic fire danger grips southeastern Australia amid extreme heat waves",
+      "summary": "Severe climate pressures struck Australia as extreme heat waves drove temperatures near 40 degrees Celsius and triggered catastrophic fire danger warnings across Victoria and South Australia. Festival events were disrupted and emergency services placed communities on maximum alert.",
+      "regions": [
+        {
+          "name": "Melbourne, Australia",
+          "lat": -37.8136,
+          "lng": 144.9631,
+          "severity": "red",
+          "detail": "Temperatures soared toward 40°C, prompting severe heat advisories and local festival cancellations due to extreme fire risks."
+        },
+        {
+          "name": "Adelaide, Australia",
+          "lat": -34.9285,
+          "lng": 138.6007,
+          "severity": "red",
+          "detail": "Emergency services issued catastrophic fire danger warnings along the state border zones ahead of high-risk wind and heat shifts."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public health systems maintain stability globally with no major outbreaks",
+      "summary": "Global public health infrastructure remained stable on December 28, 2026, with routine healthcare operations running normally worldwide. No major international disease outbreaks or acute epidemiological emergencies were reported.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization reported standard seasonal health tracking with no new global public health emergencies."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Asian shares and US futures slip as year-end trading conditions turn cautious",
+      "summary": "Global financial markets experienced cautious sentiment as Asian shares and U.S. futures ticked downward while oil prices ticked higher. Trade policy developments, including implementation steps for recent major international free trade agreements, remained a focal point for governments.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "Prime Minister Modi directed state administrations to set up facilitation desks to maximize economic gains from recent international FTAs."
+        },
+        {
+          "name": "Tokyo, Japan",
+          "lat": 35.6762,
+          "lng": 139.6503,
+          "severity": "yellow",
+          "detail": "Asian equity markets drifted lower in thin year-end trading as investors monitored shifting commodity prices."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Legislative debates on minority representation and governance unfold globally",
+      "summary": "Democratic institutions saw notable legislative focus on indigenous and minority protections, with parliamentary bodies staging high-stakes debates. Political maneuvering intensified around upcoming electoral cycles and judicial appointments in multiple regions.",
+      "regions": [
+        {
+          "name": "New Delhi, India",
+          "lat": 28.6139,
+          "lng": 77.209,
+          "severity": "yellow",
+          "detail": "The Lok Sabha engaged in an intensive legislative debate regarding tribal rights and inclusive development under party whips."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Humanitarian agencies monitor displacement risks surrounding political flashpoints",
+      "summary": "Humanitarian organizations kept a close watch on potential civilian displacement and cross-border movements driven by political volatility in South Asia. Relief networks prepared contingency measures for vulnerable populations affected by compounding political transitions and climate shocks.",
+      "regions": [
+        {
+          "name": "Dhaka, Bangladesh",
+          "lat": 23.8103,
+          "lng": 90.4125,
+          "severity": "yellow",
+          "detail": "Aid agencies monitored local stability risks as political tensions mounted around pending border arrivals."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
