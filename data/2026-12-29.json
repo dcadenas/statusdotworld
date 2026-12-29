@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-29",
+  "timestamp": 1798524171574,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Emergency UN Security Council Convenes After U.S. Airstrikes on Havana",
+      "summary": "An emergency UN Security Council meeting is convened following U.S. military airstrikes on a naval shipyard in Havana ordered by President Donald Trump. The sudden escalation has drawn widespread international condemnation and heightened geopolitical tensions between Washington and Cuba.",
+      "regions": [
+        {
+          "name": "Havana, Cuba",
+          "lat": 23.1136,
+          "lng": -82.3666,
+          "severity": "red",
+          "detail": "A naval shipyard and military facility were struck by U.S. precision airstrikes, prompting emergency international responses."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "red",
+          "detail": "The Trump administration defended the military action against Cuba, triggering swift global diplomatic fallout."
+        },
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "red",
+          "detail": "The UN Security Council scheduled an emergency session to address the sudden military escalation in the Caribbean."
+        },
+        {
+          "name": "Miami, United States",
+          "lat": 25.7617,
+          "lng": -80.1918,
+          "severity": "yellow",
+          "detail": "Cuban-American communities gathered in Little Havana to react and demonstrate following the U.S. strikes."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "The city faced ongoing massive Russian missile assaults amid persistent wartime devastation."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "Command center for the continued intensive military campaign and missile barrages targeting Ukrainian infrastructure."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Global Protests and Security Alerts Emerge Over Geopolitical Crisis",
+      "summary": "Heightened geopolitical friction has sparked overseas demonstrations and security advisories impacting diplomatic missions globally. Human rights monitors remain focused on civilian protection and freedom of assembly amid rising international tensions.",
+      "regions": [
+        {
+          "name": "Perth, Australia",
+          "lat": -31.9505,
+          "lng": 115.8605,
+          "severity": "yellow",
+          "detail": "U.S. consular posts issued safety alerts and warned personnel regarding planned public demonstrations."
+        },
+        {
+          "name": "Canberra, Australia",
+          "lat": -35.2809,
+          "lng": 149.13,
+          "severity": "yellow",
+          "detail": "Embassies increased security postures and monitored local protests related to escalating international actions."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Bomb Cyclone Nor'easter Hammers U.S. East Coast While West Braces for Floods",
+      "summary": "A powerful bomb cyclone nor'easter battered the U.S. East Coast with hurricane-force wind gusts, heavy snowfall, and widespread flooding, leaving hundreds of thousands without power and claiming multiple lives. Simultaneously, Southern California braced for an intense atmospheric river bringing torrential rain and landslide risks.",
+      "regions": [
+        {
+          "name": "New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "red",
+          "detail": "Major travel disruptions and severe weather conditions unfolded as the nor'easter pummeled the metropolitan area."
+        },
+        {
+          "name": "Richmond, United States",
+          "lat": 37.5407,
+          "lng": -77.436,
+          "severity": "red",
+          "detail": "Virginia suffered significant power outages and multiple fatalities driven by falling trees and heavy winds."
+        },
+        {
+          "name": "Charleston, United States",
+          "lat": 38.3498,
+          "lng": -81.6326,
+          "severity": "red",
+          "detail": "Heavy mountain snow accumulation exceeding two feet caused severe infrastructure strain and blocked roadways."
+        },
+        {
+          "name": "Los Angeles, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "yellow",
+          "detail": "Emergency preparations went into effect as Southern California braced for an incoming atmospheric river storm."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Public Health Systems Manage Standard Winter Respiratory Pressures",
+      "summary": "Global health networks are operating under routine winter seasonal strains, managing typical seasonal influenza and respiratory illness patterns without extraordinary emergency declarations.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization continued standard global epidemiological monitoring and seasonal guidance."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Trade Policy Friction Mounts as Tech Export Restrictions Spur Retaliation",
+      "summary": "Global markets reacted to rising trade tensions after legislative crackdowns on high-tech semiconductor exports prompted threats of retaliation. Meanwhile, severe winter weather severely disrupted retail supply chains and post-holiday travel commerce across North America.",
+      "regions": [
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "Officials threatened retaliatory measures following foreign legislative restrictions targeting critical chip exports."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.8951,
+          "lng": -77.0364,
+          "severity": "yellow",
+          "detail": "Lawmakers advanced strict export controls on advanced technology chips, tightening economic competition."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "green",
+      "headline": "Democratic Institutions Function Under Normal Legislative Frameworks",
+      "summary": "Democratic processes and institutional oversight mechanisms continue to operate via routine parliamentary and legal channels worldwide, despite heightened geopolitical rhetoric.",
+      "regions": [
+        {
+          "name": "Strasbourg, France",
+          "lat": 48.5734,
+          "lng": 7.7521,
+          "severity": "green",
+          "detail": "European institutional bodies maintained standard monitoring of regional governance and rule of law standards."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Emergency Aid Mobilized for Storm Victims and Conflict-Affected Areas",
+      "summary": "Humanitarian responders deployed emergency relief efforts to assist populations affected by the destructive U.S. East Coast bomb cyclone and power outages. Concurrently, aid organizations maintained support frameworks for vulnerable populations caught in ongoing conflict zones.",
+      "regions": [
+        {
+          "name": "Charleston, United States",
+          "lat": 38.3498,
+          "lng": -81.6326,
+          "severity": "red",
+          "detail": "Emergency crews and relief teams scrambled to restore power and clear blocked roads after severe winter storms."
+        },
+        {
+          "name": "Havana, Cuba",
+          "lat": 23.1136,
+          "lng": -82.3666,
+          "severity": "red",
+          "detail": "Local emergency response teams mobilized to address damage and civilian support needs following military strikes."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
