@@ -255,6 +255,10 @@ body {
   overflow: hidden;
   margin-top: 5px;
   touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: pointer;
 }
 
 /* Bar footer (legend) */
@@ -279,13 +283,15 @@ body {
 /* Connector line (touch: tooltip to bar) */
 .connector-line {
   position: fixed;
+  top: 0;
+  left: 0;
   z-index: 199;
   pointer-events: none;
   width: 1.5px;
   background: var(--text);
   opacity: 0;
   transition: opacity 0.1s;
-  transform: translateX(-0.75px);
+  will-change: transform, height;
 }
 
 .connector-line.visible {
@@ -294,17 +300,21 @@ body {
 
 .tooltip {
   position: fixed;
+  top: 0;
+  left: 0;
   z-index: 200;
   pointer-events: none;
   background: #fff;
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 8px 12px;
-  max-width: 320px;
+  width: max-content;
+  max-width: min(320px, calc(100vw - 24px));
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
   opacity: 0;
   transition: opacity 0.1s;
   font-size: 13px;
+  will-change: transform;
 }
 
 .tooltip.visible {
@@ -337,9 +347,14 @@ body {
 
 .tooltip.expanded {
   pointer-events: auto;
-  max-width: min(420px, 90vw);
+  width: min(420px, calc(100vw - 24px));
+  max-width: min(420px, calc(100vw - 24px));
   max-height: 60vh;
   overflow-y: auto;
+}
+
+.tooltip.dragging {
+  pointer-events: none;
 }
 
 .tooltip-severity {

@@ -18,6 +18,8 @@
   let categories = [];
   let assessments = new Map();
   const fullDayCache = new Map();
+  const inFlightDays = new Map();
+  let recentWarmPromise = null;
 
   // Vertical connector line from bar to tooltip (touch only)
   const connectorLine = document.createElement("div");
@@ -64,11 +66,55 @@
     return worst;
   }
 
-  // Tooltip — shows slim data immediately, upgrades with full data
-  function showTooltip(e, dateStr, catId) {
+  // Tooltip state
+  let activeBarSvg = null;
+  let activeCursorLine = null;
+  let activeCatId = null;
+  let activeDateStr = null;
+  let activeHasFull = false;
+  let activeClientX = 0;
+  let activeClientY = 0;
+  let activeMode = "mouse"; // "mouse" | "touch" | "touch-pinned"
+  let activePlacement = null; // "above" | "below"
+  let hideTimer = 0;
+  let lastTouchTime = 0;
+
+  function clearHideTimer() {
+    if (hideTimer) {
+      clearTimeout(hideTimer);
+      hideTimer = 0;
+    }
+  }
+
+  function scheduleHideTooltip() {
+    clearHideTimer();
+    hideTimer = setTimeout(() => {
+      hideTimer = 0;
+      if (!tooltipEl.matches(":hover")) {
+        hideTooltip();
+      }
+    }, 120);
+  }
+
+  function choosePlacement(svgRect, mode) {
+    const pad = 12;
+    const margin = mode === "mouse" ? 8 : 22;
+    const spaceAbove = svgRect.top - margin - pad;
+    const spaceBelow = window.innerHeight - svgRect.bottom - margin - pad;
+    return spaceAbove >= 260 || spaceAbove >= spaceBelow ? "above" : "below";
+  }
+
+  // Render tooltip DOM only when switching day/category or upgrading slim -> full
+  function renderTooltipContent(dateStr, catId) {
     const slim = assessments.get(dateStr);
     const full = fullDayCache.get(dateStr);
     const catData = (full || slim)?.categories?.[catId];
+    const dayChanged = dateStr !== activeDateStr || catId !== activeCatId;
+
+    activeCatId = catId;
+    activeDateStr = dateStr;
+    activeHasFull = Boolean(full);
+
     if (!catData) {
       tooltipEl.innerHTML = `
         <div class="tooltip-date">${formatDate(dateStr)}</div>
@@ -86,81 +132,179 @@
         ${sourcesHtml}
       `;
     }
-    tooltipEl.classList.add("visible", "expanded");
-    positionTooltip(e);
 
-    // Lazy-load full data if not cached yet
-    if (!full) {
-      getFullDay(dateStr).then(() => {
-        if (tooltipEl.classList.contains("visible")) {
-          showTooltip(e, dateStr, catId);
+    tooltipEl.classList.toggle("expanded", Boolean(catData));
+    if (dayChanged) {
+      tooltipEl.scrollTop = 0;
+    }
+  }
+
+  function positionTooltip() {
+    const pad = 12;
+    const margin = activeMode === "mouse" ? 8 : 22;
+    const svgRect = activeBarSvg ? activeBarSvg.getBoundingClientRect() : null;
+
+    if (svgRect) {
+      const placement = activePlacement || choosePlacement(svgRect, activeMode);
+      const availableSpace = placement === "below"
+        ? window.innerHeight - svgRect.bottom - margin - pad
+        : svgRect.top - margin - pad;
+      tooltipEl.style.maxHeight = Math.min(Math.floor(window.innerHeight * 0.6), Math.max(120, Math.floor(availableSpace))) + "px";
+    } else {
+      tooltipEl.style.maxHeight = Math.floor(window.innerHeight * 0.6) + "px";
+    }
+
+    const rect = tooltipEl.getBoundingClientRect();
+    let x = activeClientX - rect.width / 2;
+    let y;
+
+    if (svgRect) {
+      const placement = activePlacement || choosePlacement(svgRect, activeMode);
+      y = placement === "below"
+        ? svgRect.bottom + margin
+        : svgRect.top - margin - rect.height;
+    } else {
+      y = activeClientY - rect.height - pad;
+    }
+
+    // Clamp horizontally to viewport without altering tooltip containing block width
+    if (x + rect.width > window.innerWidth - pad) x = window.innerWidth - rect.width - pad;
+    if (x < pad) x = pad;
+
+    const rx = Math.round(x);
+    const ry = Math.round(y);
+    tooltipEl.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+
+    if (svgRect && activeMode !== "touch-pinned") {
+      const placement = activePlacement || choosePlacement(svgRect, activeMode);
+      let connTop;
+      let connHeight;
+      if (placement === "below") {
+        connTop = svgRect.top;
+        connHeight = Math.max(0, ry - svgRect.top);
+      } else {
+        const tooltipBottom = ry + rect.height;
+        connTop = tooltipBottom;
+        connHeight = Math.max(0, svgRect.bottom - tooltipBottom);
+      }
+      connectorLine.style.transform = `translate3d(${Math.round(activeClientX) - 0.75}px, ${Math.round(connTop)}px, 0)`;
+      connectorLine.style.height = Math.round(connHeight) + "px";
+      connectorLine.classList.add("visible");
+    } else {
+      connectorLine.classList.remove("visible");
+    }
+  }
+
+  function updateTooltip(clientX, clientY, dateStr, catId, svg, cursorLine, idx, mode) {
+    clearHideTimer();
+
+    if (activeCursorLine && activeCursorLine !== cursorLine) {
+      activeCursorLine.setAttribute("visibility", "hidden");
+    }
+    const cx = idx * (BAR_WIDTH + BAR_GAP) + BAR_WIDTH / 2;
+    cursorLine.setAttribute("x1", cx);
+    cursorLine.setAttribute("x2", cx);
+    cursorLine.setAttribute("visibility", "visible");
+    activeCursorLine = cursorLine;
+
+    const wasVisible = tooltipEl.classList.contains("visible");
+    if (activeBarSvg !== svg || !wasVisible || !activePlacement) {
+      activePlacement = choosePlacement(svg.getBoundingClientRect(), mode);
+    }
+
+    activeBarSvg = svg;
+    activeClientX = clientX;
+    activeClientY = clientY;
+    activeMode = mode;
+
+    tooltipEl.classList.toggle("dragging", mode === "touch");
+
+    const hasFull = fullDayCache.has(dateStr);
+    if (!wasVisible || catId !== activeCatId || dateStr !== activeDateStr || hasFull !== activeHasFull) {
+      renderTooltipContent(dateStr, catId);
+    }
+
+    tooltipEl.classList.add("visible");
+    positionTooltip();
+
+    // Lazy-load full data if not cached yet; guard against stale out-of-order responses
+    if (!hasFull) {
+      getFullDay(dateStr).then((data) => {
+        if (!data || !tooltipEl.classList.contains("visible") || activeDateStr !== dateStr || activeCatId !== catId) {
+          return;
         }
+        renderTooltipContent(dateStr, catId);
+        positionTooltip();
       });
     }
   }
 
-  let isTouch = false;
-
-  let activeBarSvg = null;
-
-  function positionTooltip(e) {
-    const pad = 12;
-    const clientX = e.clientX ?? 0;
-    const clientY = e.clientY ?? 0;
-    const rect = tooltipEl.getBoundingClientRect();
-    let x, y;
-
-    if (isTouch) {
-      x = clientX - rect.width / 2;
-      y = clientY - rect.height - 50;
-    } else {
-      // Position tooltip above the bar chart, centered on cursor X
-      x = clientX - rect.width / 2;
-      if (activeBarSvg) {
-        const svgRect = activeBarSvg.getBoundingClientRect();
-        y = svgRect.top - rect.height - 8;
-      } else {
-        y = clientY - rect.height - pad;
-      }
-    }
-
-    // Clamp to viewport
-    if (x + rect.width > window.innerWidth - pad) x = window.innerWidth - rect.width - pad;
-    if (x < pad) x = pad;
-    if (y < pad) y = pad;
-    tooltipEl.style.left = x + "px";
-    tooltipEl.style.top = y + "px";
-
-    if (activeBarSvg) {
-      const svgRect = activeBarSvg.getBoundingClientRect();
-      const barBottom = svgRect.bottom;
-      const tooltipBottom = y + rect.height;
-      connectorLine.style.left = clientX + "px";
-      connectorLine.style.top = tooltipBottom + "px";
-      connectorLine.style.height = Math.max(0, barBottom - tooltipBottom) + "px";
-      connectorLine.classList.add("visible");
-    }
-  }
-
   function hideTooltip() {
-    tooltipEl.classList.remove("visible", "expanded");
+    clearHideTimer();
+    tooltipEl.classList.remove("visible", "expanded", "dragging");
     connectorLine.classList.remove("visible");
+    if (activeCursorLine) {
+      activeCursorLine.setAttribute("visibility", "hidden");
+      activeCursorLine = null;
+    }
     activeBarSvg = null;
+    activeCatId = null;
+    activeDateStr = null;
+    activeHasFull = false;
+    activePlacement = null;
   }
 
+  tooltipEl.addEventListener("mouseenter", clearHideTimer);
   tooltipEl.addEventListener("mouseleave", () => {
-    hideTooltip();
+    if (Date.now() - lastTouchTime < 500) return;
+    if (activeMode === "mouse") {
+      scheduleHideTooltip();
+    }
   });
 
-  async function getFullDay(dateStr) {
-    if (fullDayCache.has(dateStr)) return fullDayCache.get(dateStr);
-    try {
-      const res = await fetch(`data/${dateStr}.json`);
-      if (!res.ok) return null;
-      const data = await res.json();
-      fullDayCache.set(dateStr, data);
-      return data;
-    } catch { return null; }
+  function getFullDay(dateStr) {
+    if (fullDayCache.has(dateStr)) return Promise.resolve(fullDayCache.get(dateStr));
+    if (inFlightDays.has(dateStr)) return inFlightDays.get(dateStr);
+
+    const promise = fetch(`data/${dateStr}.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data) fullDayCache.set(dateStr, data);
+        return data;
+      })
+      .catch(() => null)
+      .finally(() => {
+        inFlightDays.delete(dateStr);
+      });
+
+    inFlightDays.set(dateStr, promise);
+    return promise;
+  }
+
+  function warmRecentDetails() {
+    if (recentWarmPromise) return recentWarmPromise;
+    recentWarmPromise = fetch("data/recent.json")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((recentData) => {
+        if (!recentData) return;
+        for (const [date, data] of Object.entries(recentData)) {
+          if (!fullDayCache.has(date)) {
+            fullDayCache.set(date, data);
+          }
+        }
+        if (
+          tooltipEl.classList.contains("visible") &&
+          activeDateStr &&
+          activeCatId &&
+          !activeHasFull &&
+          fullDayCache.has(activeDateStr)
+        ) {
+          renderTooltipContent(activeDateStr, activeCatId);
+          positionTooltip();
+        }
+      })
+      .catch(() => {});
+    return recentWarmPromise;
   }
 
   // Detail rendering helper
@@ -203,19 +347,19 @@
 
   detailClose.addEventListener("click", closeDetail);
 
-  // Close detail panel or expanded tooltip on outside click
+  // Close detail panel or tooltip on outside click (capture so stopPropagation targets also dismiss)
   document.addEventListener("click", (e) => {
     if (detailPanel.classList.contains("open") &&
         !detailPanel.contains(e.target) &&
         !e.target.closest(".bar-chart")) {
       closeDetail();
     }
-    if (tooltipEl.classList.contains("expanded") &&
+    if (tooltipEl.classList.contains("visible") &&
         !tooltipEl.contains(e.target) &&
         !e.target.closest(".bar-chart")) {
       hideTooltip();
     }
-  });
+  }, true);
 
   // Build SVG bar chart for a category
   function buildBarSVG(dates, catId) {
@@ -239,16 +383,11 @@
       rect.setAttribute("width", BAR_WIDTH);
       rect.setAttribute("height", BAR_HEIGHT);
       rect.setAttribute("fill", color);
-      rect.style.cursor = "pointer";
-
-      rect.addEventListener("mouseenter", (e) => { activeBarSvg = svg; showTooltip(e, dateStr, catId); });
-      rect.addEventListener("mousemove", positionTooltip);
-      rect.addEventListener("mouseleave", (e) => { if (!tooltipEl.matches(":hover")) hideTooltip(); });
 
       svg.appendChild(rect);
     }
 
-    // Vertical cursor line for touch
+    // Vertical cursor line for active bar
     const cursorLine = document.createElementNS(ns, "line");
     cursorLine.setAttribute("y1", 0);
     cursorLine.setAttribute("y2", BAR_HEIGHT);
@@ -256,51 +395,70 @@
     cursorLine.setAttribute("stroke-width", "1");
     cursorLine.setAttribute("stroke-opacity", "0.5");
     cursorLine.setAttribute("visibility", "hidden");
+    cursorLine.style.pointerEvents = "none";
     svg.appendChild(cursorLine);
 
-    // Touch slide support for mobile
+    // Shared X hit-testing for continuous mouse and touch scrubbing
     let touchActive = false;
 
-    function dateFromTouch(touch) {
+    function indexFromClientX(clientX) {
       const svgRect = svg.getBoundingClientRect();
-      const x = touch.clientX - svgRect.left;
-      const ratio = x / svgRect.width;
+      const x = clientX - svgRect.left;
+      const ratio = svgRect.width > 0 ? x / svgRect.width : 0;
       const idx = Math.floor(ratio * dates.length);
       return Math.max(0, Math.min(dates.length - 1, idx));
     }
 
-    function showCursorAt(idx) {
-      const cx = idx * (BAR_WIDTH + BAR_GAP) + BAR_WIDTH / 2;
-      cursorLine.setAttribute("x1", cx);
-      cursorLine.setAttribute("x2", cx);
-      cursorLine.setAttribute("visibility", "visible");
-    }
+    svg.addEventListener("mouseenter", (e) => {
+      if (Date.now() - lastTouchTime < 500) return;
+      const idx = indexFromClientX(e.clientX);
+      updateTooltip(e.clientX, e.clientY, dates[idx], catId, svg, cursorLine, idx, "mouse");
+    });
+
+    svg.addEventListener("mousemove", (e) => {
+      if (Date.now() - lastTouchTime < 500) return;
+      const idx = indexFromClientX(e.clientX);
+      updateTooltip(e.clientX, e.clientY, dates[idx], catId, svg, cursorLine, idx, "mouse");
+    });
+
+    svg.addEventListener("mouseleave", () => {
+      if (Date.now() - lastTouchTime < 500) return;
+      scheduleHideTooltip();
+    });
 
     svg.addEventListener("touchstart", (e) => {
+      lastTouchTime = Date.now();
       touchActive = true;
-      isTouch = true;
-      activeBarSvg = svg;
-      const idx = dateFromTouch(e.touches[0]);
-      showCursorAt(idx);
-      showTooltip(e.touches[0], dates[idx], catId);
+      const touch = e.touches[0];
+      const idx = indexFromClientX(touch.clientX);
+      updateTooltip(touch.clientX, touch.clientY, dates[idx], catId, svg, cursorLine, idx, "touch");
       e.preventDefault();
     }, { passive: false });
 
     svg.addEventListener("touchmove", (e) => {
       if (!touchActive) return;
-      const idx = dateFromTouch(e.touches[0]);
-      showCursorAt(idx);
-      showTooltip(e.touches[0], dates[idx], catId);
+      lastTouchTime = Date.now();
+      const touch = e.touches[0];
+      const idx = indexFromClientX(touch.clientX);
+      updateTooltip(touch.clientX, touch.clientY, dates[idx], catId, svg, cursorLine, idx, "touch");
       e.preventDefault();
     }, { passive: false });
 
-    svg.addEventListener("touchend", (e) => {
+    function endTouch() {
       if (!touchActive) return;
+      lastTouchTime = Date.now();
       touchActive = false;
-      isTouch = false;
+      activeMode = "touch-pinned";
+      tooltipEl.classList.remove("dragging");
       cursorLine.setAttribute("visibility", "hidden");
+      if (activeCursorLine === cursorLine) {
+        activeCursorLine = null;
+      }
       connectorLine.classList.remove("visible");
-    });
+    }
+
+    svg.addEventListener("touchend", endTouch);
+    svg.addEventListener("touchcancel", endTouch);
 
     return svg;
   }
@@ -521,6 +679,7 @@
       if (assessments.size === 0) { showEmpty(); return; }
 
       render();
+      warmRecentDetails();
     } catch (e) {
       console.error("Failed to load:", e);
       showEmpty();
