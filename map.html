@@ -341,8 +341,24 @@
       box-shadow: 0 4px 20px rgba(0,0,0,0.4) !important;
     }
 
-    .maplibregl-popup-tip {
+    .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+    .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+    .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
       border-top-color: var(--surface) !important;
+    }
+
+    .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+    .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+    .maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+      border-bottom-color: var(--surface) !important;
+    }
+
+    .maplibregl-popup-anchor-left .maplibregl-popup-tip {
+      border-right-color: var(--surface) !important;
+    }
+
+    .maplibregl-popup-anchor-right .maplibregl-popup-tip {
+      border-left-color: var(--surface) !important;
     }
 
     .maplibregl-popup-close-button {
@@ -587,8 +603,16 @@
     }
 
     async function init() {
-      const resp = await fetch("data/recent.json");
-      const data = await resp.json();
+      let data;
+      try {
+        const resp = await fetch("data/recent.json");
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        data = await resp.json();
+      } catch (err) {
+        console.error("Failed to load map:", err);
+        document.getElementById("loading").textContent = "Failed to load map data.";
+        return;
+      }
 
       allDates = Object.keys(data).sort();
       if (allDates.length === 0) {
@@ -629,27 +653,7 @@
 
       map = new maplibregl.Map({
         container: "map",
-        style: {
-          version: 8,
-          sources: {
-            carto: {
-              type: "raster",
-              tiles: ["https://a.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}@2x.png"],
-              tileSize: 256,
-              attribution: '&copy; <a href="https://carto.com">CARTO</a> &copy; <a href="https://openstreetmap.org">OSM</a>',
-            },
-            "carto-labels": {
-              type: "raster",
-              tiles: ["https://a.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}@2x.png"],
-              tileSize: 256,
-            },
-          },
-          layers: [
-            { id: "background", type: "background", paint: { "background-color": "#0a0a0c" } },
-            { id: "carto-base", type: "raster", source: "carto", paint: { "raster-opacity": 0.85, "raster-brightness-max": 0.5 } },
-            { id: "carto-labels", type: "raster", source: "carto-labels", paint: { "raster-opacity": 0.5 } },
-          ],
-        },
+        style: "https://tiles.openfreemap.org/styles/dark",
         center: [10, 15],
         zoom: 1.05,
         minZoom: 0,
@@ -660,7 +664,25 @@
 
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
 
+      map.on("styleimagemissing", (e) => {
+        if (!map.hasImage(e.id)) {
+          map.addImage(e.id, { width: 1, height: 1, data: new Uint8Array(4) });
+        }
+      });
+
       map.on("load", () => {
+        for (const layer of map.getStyle().layers || []) {
+          if (layer.type === "symbol" && layer.layout?.["text-field"] && layer.id !== "highway_name_motorway") {
+            map.setLayoutProperty(layer.id, "text-field", [
+              "coalesce",
+              ["get", "name_en"],
+              ["get", "name:en"],
+              ["get", "name:latin"],
+              ["get", "name"],
+            ]);
+          }
+        }
+
         const geojson = getFilteredGeoJSON();
 
         map.addSource("events", { type: "geojson", data: geojson });
