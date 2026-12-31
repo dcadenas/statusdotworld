@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-31",
+  "timestamp": 1798696957613,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Russia-Ukraine 48-hour New Year truce begins following heavy strikes",
+      "summary": "A U.S.-brokered 48-hour New Year ceasefire between Russia and Ukraine went into effect, preceded by intensive Russian missile and drone attacks that knocked out power in Kyiv and a large-scale prisoner exchange of 350 individuals each. Meanwhile, Middle East tensions remained acute with regional shipping threats and aerial alerts around the Persian Gulf.",
+      "regions": [
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "Heavy pre-ceasefire missile strikes knocked out power across multiple districts of the capital just before the New Year truce took effect."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "The Russian Defense Ministry announced the 48-hour frontline ceasefire while coordinating prisoner exchanges with Ukrainian authorities."
+        },
+        {
+          "name": "Riyadh, Saudi Arabia",
+          "lat": 24.7136,
+          "lng": 46.6753,
+          "severity": "yellow",
+          "detail": "An explosion was heard following a hostile aerial threat warning, heightening regional security concerns amid ongoing Middle East conflicts."
+        },
+        {
+          "name": "Taiz, Yemen",
+          "lat": 13.5795,
+          "lng": 44.0209,
+          "severity": "red",
+          "detail": "A residential neighborhood suffered a destructive missile strike injuring dozens of civilians amid localized fighting."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Rights groups report increased detentions and harassment of dissidents in Cuba",
+      "summary": "Human rights organizations warned of a severe internal crackdown in Cuba following recent U.S. airstrikes, with security forces detaining and harassing political dissenters. Globally, civil liberties groups continued tracking heightened digital surveillance and speech restrictions heading into the new year.",
+      "regions": [
+        {
+          "name": "Havana, Cuba",
+          "lat": 23.1136,
+          "lng": -82.3666,
+          "severity": "red",
+          "detail": "Security forces launched detentions and crackdowns against domestic dissidents and critics following recent military escalations."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Policy debates intensified over foreign intervention fallout and civil liberties protection standards."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe storms and lingering El Niño impacts threaten millions globally",
+      "summary": "A powerful multi-day winter storm system targeted California, placing millions under emergency alerts for life-threatening flooding and heavy snow as the year closed. Meanwhile, Ecuadorian officials reported that 10 million citizens have been affected by long-term El Niño weather phenomena requiring massive reconstruction efforts.",
+      "regions": [
+        {
+          "name": "Los Angeles, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "red",
+          "detail": "A monster storm system brought high-risk flooding and heavy rainfall to Southern California threatening communities into the New Year."
+        },
+        {
+          "name": "Guayaquil, Ecuador",
+          "lat": -2.1894,
+          "lng": -79.8891,
+          "severity": "yellow",
+          "detail": "Authorities highlighted that nearly 10 million residents face severe disruptions from ongoing El Niño weather extremes."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Global health systems manage routine holiday pressures without major outbreaks",
+      "summary": "Public health networks worldwide experienced standard seasonal winter illness volumes and holiday travel medical demands, but reported no novel global epidemic emergencies or catastrophic outbreaks on this date.",
+      "regions": [
+        {
+          "name": "Geneva, Switzerland",
+          "lat": 46.2044,
+          "lng": 6.1432,
+          "severity": "green",
+          "detail": "The World Health Organization maintained routine monitoring of global disease indicators without declaring new international health emergencies."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Global energy markets and trade face friction from geopolitical conflicts",
+      "summary": "International supply chains and energy markets closed out the year under persistent pressure from maritime security threats in the Red Sea and Gulf regions. Analysts noted that ongoing military escalations continued to introduce volatility into shipping and commodity pricing.",
+      "regions": [
+        {
+          "name": "Strait of Hormuz, Iran",
+          "lat": 26.5667,
+          "lng": 56.25,
+          "severity": "yellow",
+          "detail": "Commercial maritime traffic faced heightened operational risks and security checks due to lingering regional hostilities."
+        },
+        {
+          "name": "Frankfurt, Germany",
+          "lat": 50.1109,
+          "lng": 8.6821,
+          "severity": "green",
+          "detail": "Financial institutions finalized year-end balancing while factoring geopolitical energy instability into 2027 forecasts."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Concerns mount over executive overreach and information controls",
+      "summary": "Tensions over unilateral military actions and circumvention of legislative oversight sparked fierce democratic debates in several nations. Concurrently, authoritarian states tightened media controls and communication oversight heading into the new year.",
+      "regions": [
+        {
+          "name": "Beijing, China",
+          "lat": 39.9042,
+          "lng": 116.4074,
+          "severity": "yellow",
+          "detail": "State leadership emphasized tightening international communication controls and ideological alignment within media platforms."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Lawmakers raised constitutional questions regarding executive power deployment following recent unannounced foreign strikes."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Winter weather and conflict displacement strain global aid operations",
+      "summary": "Humanitarian agencies worked frantically to deliver emergency supplies to conflict-stricken populations in Ukraine and Yemen amidst severe winter conditions and infrastructure damage. Relief workers highlighted critical shortages of heating, electricity, and medical care for displaced persons.",
+      "regions": [
+        {
+          "name": "Kharkiv, Ukraine",
+          "lat": 49.9935,
+          "lng": 36.2304,
+          "severity": "red",
+          "detail": "Relief groups struggled to assist frontline communities enduring freezing temperatures following widespread utility strikes."
+        },
+        {
+          "name": "Sanaa, Yemen",
+          "lat": 15.3694,
+          "lng": 44.191,
+          "severity": "red",
+          "detail": "Humanitarian access remained restricted as local health facilities grappled with mass casualties from sudden kinetic strikes."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
