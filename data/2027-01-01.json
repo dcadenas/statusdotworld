@@ -1,0 +1,181 @@
+{
+  "date": "2027-01-01",
+  "timestamp": 1798783364966,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "Middle East tensions remain volatile as Iran states readiness for conflict",
+      "summary": "Geopolitical tensions persist globally as Iran declares readiness for potential military escalation while Washington weighs new strikes following a turbulent prior year. Meanwhile, European leaders addressing New Year messages note that Russia's ongoing war against Ukraine approaches critical junctures with intensified aerial attacks.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Iranian officials stated they are fully prepared for war as regional tensions remain high over U.S. policy."
+        },
+        {
+          "name": "Kyiv, Ukraine",
+          "lat": 50.4501,
+          "lng": 30.5234,
+          "severity": "red",
+          "detail": "President Zelenskyy highlighted ongoing defense challenges and drone developments as Russian attacks continue."
+        },
+        {
+          "name": "Moscow, Russia",
+          "lat": 55.7558,
+          "lng": 37.6173,
+          "severity": "red",
+          "detail": "The Kremlin maintained aggressive postures and reported potential diplomatic talks while sustaining military operations."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The administration deliberated on strategic military options and trade restrictions affecting global stability."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "AI-driven cyberattacks surge, prompting emergency countermeasures",
+      "summary": "Digital rights and cybersecurity face mounting pressure as automated code-theft and AI-driven hacking attempts target critical infrastructure. Tech firms and regional governments have had to scramble emergency blocks to safeguard civilian data and public portals.",
+      "regions": [
+        {
+          "name": "Richmond, Virginia, United States",
+          "lat": 37.5407,
+          "lng": -77.436,
+          "severity": "yellow",
+          "detail": "State officials declared a cyber emergency following sophisticated automated hacking attempts."
+        },
+        {
+          "name": "Paris, France",
+          "lat": 48.8566,
+          "lng": 2.3522,
+          "severity": "yellow",
+          "detail": "Public digital services temporarily pulled online tax sites offline following security threats."
+        },
+        {
+          "name": "San Francisco, California, United States",
+          "lat": 37.7749,
+          "lng": -122.4194,
+          "severity": "yellow",
+          "detail": "AI safety researchers at Anthropic successfully foiled coordinated automated code theft and hacking vectors."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "red",
+      "headline": "Severe cold waves and deadly avalanches strike regions globally",
+      "summary": "Extreme weather impacts multiple populations at the start of the year, driven by lingering severe winter conditions and climate volatility. An avalanche in Kashmir buried a local village resulting in dozens of casualties, while intense cold waves swept across East Asia.",
+      "regions": [
+        {
+          "name": "Gurez Valley, India",
+          "lat": 34.6465,
+          "lng": 74.8876,
+          "severity": "red",
+          "detail": "A massive avalanche buried a remote mountain village, leading to over thirty fatalities and multiple missing persons."
+        },
+        {
+          "name": "Seoul, South Korea",
+          "lat": 37.5665,
+          "lng": 126.978,
+          "severity": "yellow",
+          "detail": "Citizens faced piercing sub-zero cold waves and heavy seasonal snowfalls hitting coastal regions."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "green",
+      "headline": "Routine health system adjustments take effect for the new year",
+      "summary": "Public health sectors globally report stable conditions with no major novel outbreaks emerging on this date. Statutory updates to medical fee schedules, insurance structures, and worker health provisions went into standard implementation.",
+      "regions": [
+        {
+          "name": "Sacramento, California, United States",
+          "lat": 38.5816,
+          "lng": -121.4944,
+          "severity": "green",
+          "detail": "State agencies updated medical device fee schedules and workers' compensation frameworks effective January 1."
+        },
+        {
+          "name": "The Hague, Netherlands",
+          "lat": 52.0705,
+          "lng": 4.3007,
+          "severity": "green",
+          "detail": "New annual adjustments to national health insurance premiums and statutory care rates officially launched."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "yellow",
+      "headline": "Wall Street closes out year with losses as new trade tariffs loom",
+      "summary": "Global financial markets navigate economic headwinds following a late-year market losing streak and new protectionist trade measures. The U.S. enacted new tariffs on refined copper imports alongside stringent bans targeting foreign vehicle manufacturing.",
+      "regions": [
+        {
+          "name": "New York, New York, United States",
+          "lat": 40.7128,
+          "lng": -74.006,
+          "severity": "yellow",
+          "detail": "Wall Street wrapped up a multi-day losing streak as investors weighed economic forecasts for the new year."
+        },
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "The White House implemented new 15% tariffs on imported refined copper to protect domestic manufacturing."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "green",
+      "headline": "Transitional governance steps and legislative handovers proceed normally",
+      "summary": "Democratic processes operate under standard institutional routines with leadership preparations underway for incoming legislative terms. State and national authorities implemented previously enacted regulatory transparency and pre-merger notification statutes.",
+      "regions": [
+        {
+          "name": "Brooklyn, New York, United States",
+          "lat": 40.6782,
+          "lng": -73.9442,
+          "severity": "green",
+          "detail": "Congressional leaders prepared for the formal opening of the new legislative session."
+        },
+        {
+          "name": "Los Angeles, California, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "green",
+          "detail": "New state antitrust pre-merger notification oversight laws took effect to streamline corporate reviews."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "yellow",
+      "headline": "Emergency transit accidents and winter relief efforts strain agencies",
+      "summary": "Humanitarian responders address seasonal transport accidents and winter displacement challenges. A fatal tour bus crash in Turkey compounded icy road hazards, while regional mediators worked to prevent broader humanitarian crises in conflict zones.",
+      "regions": [
+        {
+          "name": "Erzincan, Turkey",
+          "lat": 39.7505,
+          "lng": 39.4911,
+          "severity": "yellow",
+          "detail": "A severe tour bus crash on icy roads traveling toward Georgia resulted in numerous fatalities and injuries."
+        },
+        {
+          "name": "Doha, Qatar",
+          "lat": 25.276987,
+          "lng": 51.520008,
+          "severity": "yellow",
+          "detail": "Diplomatic mediators engaged in emergency talks to prevent escalation and protect regional populations."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
