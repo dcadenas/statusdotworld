@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-02",
+  "timestamp": 1798869757549,
+  "categories": {
+    "armed-conflicts": {
+      "severity": "red",
+      "headline": "US and Israel resume major military offensive against Iran",
+      "summary": "The United States and Israel launched a massive new wave of air and missile strikes across multiple provinces in Iran, shattering a months-long stalemate. Iran retaliated with missile launches toward Israel and regional targets, triggering widespread airspace closures and high alert across the Middle East.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Capital city rocked by heavy explosions as U.S. and Israeli aerial offensives targeted leadership and military installations."
+        },
+        {
+          "name": "Tel Aviv, Israel",
+          "lat": 32.0853,
+          "lng": 34.7818,
+          "severity": "red",
+          "detail": "Air raid sirens sounded and interceptors engaged incoming retaliatory missile fire from Iran."
+        },
+        {
+          "name": "Mashhad, Iran",
+          "lat": 36.2605,
+          "lng": 59.6168,
+          "severity": "red",
+          "detail": "Targeted by strategic strikes aiming at high-ranking officials and buildings associated with Supreme leadership."
+        },
+        {
+          "name": "Al Kharj, Saudi Arabia",
+          "lat": 24.1505,
+          "lng": 47.3119,
+          "severity": "yellow",
+          "detail": "Saudi air defenses intercepted ballistic missiles targeting the region near Prince Sultan Air Base."
+        },
+        {
+          "name": "Dubai, United Arab Emirates",
+          "lat": 25.2048,
+          "lng": 55.2708,
+          "severity": "yellow",
+          "detail": "Major regional travel hub affected by sudden flight check-in suspensions and heightened security protocols."
+        }
+      ],
+      "sources": []
+    },
+    "human-rights": {
+      "severity": "yellow",
+      "headline": "Civilian areas impacted as regional conflict and crackdowns escalate",
+      "summary": "Renewed warfare across dozens of Iranian provinces has raised severe protection concerns for civilians caught in military bombardments. Concurrently, international tech and surveillance debates continue as governments tighten security postures.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Residential sectors sustained collateral impacts amid extensive nationwide aerial bombings."
+        },
+        {
+          "name": "Gaza City, Gaza",
+          "lat": 31.5,
+          "lng": 34.4667,
+          "severity": "red",
+          "detail": "Ongoing humanitarian crisis and casualties continued to mount following preceding holiday attacks."
+        }
+      ],
+      "sources": []
+    },
+    "climate-events": {
+      "severity": "yellow",
+      "headline": "Severe winter storms batter coastal and southern regions",
+      "summary": "Powerful storm systems impacted North America, bringing severe flooding, mudslides, and structural damage to parts of southern California. Meanwhile, energy infrastructure stress heightened environmental and resource vulnerabilities globally.",
+      "regions": [
+        {
+          "name": "Los Angeles, United States",
+          "lat": 34.0522,
+          "lng": -118.2437,
+          "severity": "yellow",
+          "detail": "Severe storms swept through Southern California, causing mobile homes to be swept away and overwhelming levees."
+        }
+      ],
+      "sources": []
+    },
+    "public-health": {
+      "severity": "yellow",
+      "headline": "Medical infrastructure strained by emergency surges in conflict zones",
+      "summary": "Medical facilities across multiple Iranian provinces face critical capacity strains following widespread multi-site bombings. Humanitarian access remains severely restricted due to active combat and widespread airspace shutdowns.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Hospitals moved to emergency triage status to handle casualties resulting from sudden military strikes."
+        }
+      ],
+      "sources": []
+    },
+    "economic-crises": {
+      "severity": "red",
+      "headline": "Global markets shudder as Middle East energy conflict reignites",
+      "summary": "The resumption of hostilities between the U.S., Israel, and Iran sent immediate shockwaves through global economic markets, spiking oil prices and triggering massive airline disruptions. In North America, looming trade tariff friction between the U.S. and Canada added further commercial strain.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "red",
+          "detail": "Federal administration instituted strict economic warnings regarding energy infrastructure protection amid escalating conflict."
+        },
+        {
+          "name": "Ottawa, Canada",
+          "lat": 45.4215,
+          "lng": -75.6972,
+          "severity": "yellow",
+          "detail": "Responded to impending U.S. auto tariffs with warnings of trade retaliation to safeguard domestic industries."
+        },
+        {
+          "name": "London, United Kingdom",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "severity": "yellow",
+          "detail": "Households faced sharp economic pressures as a new 26% energy price cap took effect across Great Britain."
+        }
+      ],
+      "sources": []
+    },
+    "democratic-erosion": {
+      "severity": "yellow",
+      "headline": "Legislative friction and emergency decrees follow sudden military actions",
+      "summary": "Unilateral military escalations bypass immediate legislative consensus in major democratic nations, drawing sharp pushback from political opposition lawmakers. Concerns over executive overreach mount as emergency measures are enacted.",
+      "regions": [
+        {
+          "name": "Washington, D.C., United States",
+          "lat": 38.9072,
+          "lng": -77.0369,
+          "severity": "yellow",
+          "detail": "Congressional Democrats vowed to advance binding legislation to curb unauthorized military engagements."
+        }
+      ],
+      "sources": []
+    },
+    "humanitarian": {
+      "severity": "red",
+      "headline": "Mass displacement and transport paralysis follow renewed regional war",
+      "summary": "Widespread airspace closures and active hostilities across the Middle East trapped thousands of travelers and amplified humanitarian needs. Emergency aid coordination faces immense hurdles as regional infrastructure absorbs continuous missile strikes.",
+      "regions": [
+        {
+          "name": "Tehran, Iran",
+          "lat": 35.6892,
+          "lng": 51.389,
+          "severity": "red",
+          "detail": "Red Crescent societies reported strikes across dozens of provinces, heavily disrupting local humanitarian services."
+        },
+        {
+          "name": "Dubai, United Arab Emirates",
+          "lat": 25.2048,
+          "lng": 55.2708,
+          "severity": "yellow",
+          "detail": " Thousands of international passengers faced stranding following sudden check-in halts and flight cancellations."
+        }
+      ],
+      "sources": []
+    }
+  }
+}
